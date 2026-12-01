@@ -2,8 +2,8 @@ import { CURATED_DECK } from "./deck.js";
 
 const INDIA_CENTER = [22.2, 79.0];
 const ROUNDS_PER_GAME = 5;
-const TILE_URL = "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png";
-const TILE_ATTR = "&copy; OpenStreetMap &copy; CARTO";
+const TILE_URL = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
+const TILE_ATTR = "&copy; OpenStreetMap contributors";
 
 // Optional override via window.GALI_API_BASE or localStorage
 function getApiBase() {
