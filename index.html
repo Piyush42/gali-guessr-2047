@@ -18,8 +18,11 @@
     </div>
 
     <nav class="nav-pills" aria-label="Game mode">
-      <button class="nav-btn active" id="nav-play" type="button">Play 2047</button>
-      <button class="nav-btn" id="nav-create" type="button">Put Your Street in 2047</button>
+      <button class="nav-btn" id="nav-daily" type="button">Daily</button>
+      <button class="nav-btn active" id="nav-play" type="button">Play</button>
+      <button class="nav-btn" id="nav-streak" type="button">Streak</button>
+      <button class="nav-btn" id="nav-atlas" type="button">Atlas</button>
+      <button class="nav-btn" id="nav-create" type="button">Your Street</button>
     </nav>
 
     <div class="score-hud" id="score-hud">
@@ -27,24 +30,31 @@
         <option value="all">All India</option>
         <option value="easy">Easy · Metros</option>
         <option value="medium">Medium · Tier-2/3</option>
-        <option value="hard">Hard · Minimal Clues &amp; NE</option>
+        <option value="hard">Hard · Minimal &amp; NE</option>
+        <option value="northeast">Northeast Only</option>
       </select>
+      <div class="stat" id="stat-timer" hidden>
+        <span class="lbl">Time</span>
+        <span class="val" id="hud-timer">60s</span>
+      </div>
       <div class="stat">
-        <span class="lbl">Round</span>
+        <span class="lbl" id="hud-round-lbl">Round</span>
         <span class="val" id="hud-round">1 / 5</span>
       </div>
       <div class="stat">
-        <span class="lbl">Score</span>
+        <span class="lbl" id="hud-score-lbl">Score</span>
         <span class="val gold" id="hud-score">0</span>
       </div>
       <div class="stat">
-        <span class="lbl">Best</span>
+        <span class="lbl" id="hud-best-lbl">Best</span>
         <span class="val" id="hud-best">0</span>
       </div>
+      <button class="hud-icon-btn" id="timer-toggle-btn" type="button" title="Toggle 60s Blitz timer">60s</button>
+      <button class="hud-icon-btn" id="sound-toggle-btn" type="button" title="Toggle sound effects">SFX</button>
     </div>
   </header>
 
-  <!-- Play Mode: Full-bleed 2047 Street Viewport -->
+  <!-- Play / Daily / Streak Viewport -->
   <main id="play-view">
     <div class="stage-viewport" id="stage-viewport">
       <div class="street-canvas" id="street-canvas">
@@ -53,22 +63,28 @@
     </div>
     <div class="vignette"></div>
 
-    <div class="challenge-banner" id="challenge-banner" hidden>
-      Friend Challenge · Guess where this 2047 street is!
+    <div class="left-dock">
+      <div class="mode-banner" id="mode-banner" hidden></div>
+      <div class="hint-chips" id="hint-chips"></div>
+      <div class="zoom-bar">
+        <button class="icon-btn" id="zoom-out" type="button" title="Zoom out">−</button>
+        <button class="icon-btn" id="zoom-in" type="button" title="Zoom in">+</button>
+        <button class="icon-btn" id="zoom-reset" type="button" title="Reset view">↺</button>
+        <button class="hint-btn" id="hint-btn" type="button" title="Reveal a clue (H)">💡 Hint (−400)</button>
+        <span class="zoom-hint">Scroll/drag · H hint · M map</span>
+      </div>
     </div>
 
-    <div class="zoom-bar">
-      <button class="icon-btn" id="zoom-out" type="button" title="Zoom out">−</button>
-      <button class="icon-btn" id="zoom-in" type="button" title="Zoom in">+</button>
-      <button class="icon-btn" id="zoom-reset" type="button" title="Reset view">↺</button>
-      <span class="zoom-hint">Scroll or drag to inspect scripts, transit &amp; architecture</span>
-    </div>
+    <button class="mobile-map-fab" id="mobile-map-fab" type="button">📍 Open India Map</button>
 
     <!-- Expandable India Pin-Drop Map -->
     <aside class="map-dock" id="map-dock">
       <div class="map-dock-head">
         <strong>Drop Pin · India 2047</strong>
-        <button class="mini-btn" id="toggle-map-size" type="button">Expand</button>
+        <div class="btn-group">
+          <button class="mini-btn" id="toggle-map-size" type="button">Expand</button>
+          <button class="mini-btn" id="close-mobile-map" type="button" style="display:none">Hide</button>
+        </div>
       </div>
       <div class="map-box" id="guess-map"></div>
       <button class="primary-btn" id="lock-guess-btn" type="button" disabled>
@@ -84,6 +100,7 @@
         <div>
           <div class="reveal-eyebrow" id="reveal-eyebrow">Round 1 · Karnataka</div>
           <h2 class="reveal-title" id="reveal-title">100 Feet Rd, Indiranagar · Bengaluru</h2>
+          <div class="badge-row" id="reveal-badges"></div>
         </div>
         <div class="reveal-score-box">
           <div class="reveal-points" id="reveal-points">+4,820 pts</div>
@@ -102,7 +119,7 @@
             <div class="compare-divider" id="reveal-divider"></div>
             <div class="compare-handle" id="reveal-handle">◂▸</div>
           </div>
-          <div class="compare-controls">
+          <div class="compare-controls" id="reveal-compare-controls">
             <div class="btn-group">
               <button class="mini-btn" data-cmp="100" type="button">Today</button>
               <button class="mini-btn" id="reveal-mid-btn" type="button" hidden>+1 Doubling (~2037)</button>
@@ -113,21 +130,21 @@
           </div>
         </div>
 
-        <div style="display:flex;flex-direction:column;gap:12px;">
+        <div style="display:flex;flex-direction:column;gap:10px;">
           <div class="reveal-map" id="reveal-map"></div>
           <div class="info-block">
             <h4>What changed by 2047</h4>
             <div id="reveal-changes"></div>
           </div>
           <div class="info-block" id="reveal-clues-wrap">
-            <h4>2047 Clues in this frame</h4>
+            <h4>Clues &amp; District Context</h4>
             <ul class="clue-list" id="reveal-clues"></ul>
           </div>
         </div>
       </div>
 
       <div class="modal-footer">
-        <span style="font-size:12.5px;color:var(--muted)" id="reveal-footer-note">Press Space or Enter for the next street</span>
+        <span style="font-size:12.5px;color:var(--muted)" id="reveal-footer-note">Press Space or Enter to continue</span>
         <div class="btn-group">
           <button class="secondary-btn" id="reveal-create-btn" type="button">Try Your Own Street</button>
           <button class="primary-btn" id="next-round-btn" type="button" style="width:auto;padding-inline:22px;">Next Street →</button>
@@ -142,7 +159,7 @@
       <div class="reveal-head">
         <div>
           <div class="reveal-eyebrow" id="summary-rank">Viksit Navigator</div>
-          <h2 class="reveal-title">India 2047 Expedition Complete</h2>
+          <h2 class="reveal-title" id="summary-title">India 2047 Expedition Complete</h2>
         </div>
         <div class="reveal-score-box">
           <div class="reveal-points" id="summary-total">0 / 25,000</div>
@@ -158,10 +175,32 @@
       <div class="modal-footer">
         <button class="secondary-btn" id="copy-score-btn" type="button">Copy Share Score</button>
         <div class="btn-group">
-          <button class="secondary-btn" id="summary-create-btn" type="button">Put Your Street in 2047</button>
+          <button class="secondary-btn" id="summary-atlas-btn" type="button">View Discovery Atlas</button>
           <button class="primary-btn" id="play-again-btn" type="button" style="width:auto;padding-inline:22px;">Play Again</button>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- India 2047 Discovery Atlas -->
+  <section class="atlas-view" id="atlas-view" hidden>
+    <aside class="atlas-sidebar">
+      <div>
+        <div class="reveal-eyebrow">India 2047 Progress</div>
+        <h2>Discovery Atlas</h2>
+      </div>
+      <div class="atlas-stats">
+        <div class="atlas-stat"><strong id="atlas-discovered">0</strong><span>Discovered</span></div>
+        <div class="atlas-stat"><strong id="atlas-total">0</strong><span>Total Streets</span></div>
+        <div class="atlas-stat"><strong id="atlas-states">0</strong><span>States Lit</span></div>
+      </div>
+      <div class="field">
+        <input class="text-input" id="atlas-search" type="search" placeholder="Filter discovered cities or states…" />
+      </div>
+      <div class="atlas-list" id="atlas-list"></div>
+    </aside>
+    <div class="atlas-map-wrap">
+      <div id="atlas-map"></div>
     </div>
   </section>
 
@@ -191,7 +230,7 @@
         <div class="field">
           <label for="addr-input">1. Find your Indian address</label>
           <div style="display:flex;gap:8px;">
-            <input class="text-input" id="addr-input" type="text" placeholder="e.g. FC Road Pune, Connaught Place, Bandra West…" />
+            <input class="text-input" id="addr-input" type="text" placeholder="e.g. FC Road Pune, Hazratganj Lucknow, Shillong…" />
             <button class="secondary-btn" id="addr-search-btn" type="button">Find</button>
           </div>
           <div class="search-results" id="addr-results"></div>
@@ -239,9 +278,9 @@
           <h2 id="studio-res-title">See how your street transforms</h2>
         </div>
         <div class="compare-box" id="studio-compare">
-          <img id="studio-today-img" src="assets/streets/bengaluru_today.png" alt="Street today" />
+          <img id="studio-today-img" src="assets/deck500/bengaluru_today.jpg" alt="Street today" />
           <div class="compare-after" id="studio-after-wrap">
-            <img id="studio-future-img" src="assets/streets/bengaluru_2047.jpg" alt="Street in 2047" />
+            <img id="studio-future-img" src="assets/deck500/bengaluru_2047.jpg" alt="Street in 2047" />
           </div>
           <span class="compare-pill" id="studio-pill">India 2047</span>
           <div class="compare-divider" id="studio-divider"></div>

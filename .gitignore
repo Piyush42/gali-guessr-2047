@@ -1,5 +1,7 @@
 .local-data/
 worker/node_modules/
 worker/.wrangler/
+scripts/.tmp_img/
+scripts/.batch_spend.json
 .DS_Store
 *.log

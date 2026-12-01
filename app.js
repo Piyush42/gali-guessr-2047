@@ -1,11 +1,18 @@
 import { CURATED_DECK } from "./deck.js";
+import { sfx } from "./sfx.js";
 
 const INDIA_CENTER = [22.2, 79.0];
 const ROUNDS_PER_GAME = 5;
+const BLITZ_SECONDS = 60;
 const TILE_URL = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
 const TILE_ATTR = "&copy; OpenStreetMap contributors";
 
-// Optional override via window.GALI_API_BASE or localStorage
+const NE_STATES = new Set([
+  "Assam", "Meghalaya", "Mizoram", "Manipur", "Nagaland", "Tripura", "Arunachal Pradesh", "Sikkim",
+]);
+
+const HINT_COSTS = [400, 800, 1200];
+
 function getApiBase() {
   return (localStorage.getItem("gali_api_base") || window.GALI_API_BASE || "").replace(/\/+$/, "");
 }
@@ -14,7 +21,7 @@ function apiUrl(path) {
   return base ? `${base}${path}` : path;
 }
 
-// ─── Math & Scoring ───────────────────────────────────────────────────────────
+// ─── Math, Seeded RNG & Scoring ───────────────────────────────────────────────
 function haversineKm(lat1, lng1, lat2, lng2) {
   const R = 6371;
   const toRad = (d) => (d * Math.PI) / 180;
@@ -27,7 +34,7 @@ function haversineKm(lat1, lng1, lat2, lng2) {
 }
 
 function scoreFromKm(km) {
-  if (km < 0.75) return 5000;
+  if (km < 1.0) return 5000;
   return Math.max(0, Math.round(5000 * Math.exp(-km / 340)));
 }
 
@@ -38,7 +45,7 @@ function formatKm(km) {
 }
 
 function rankForScore(total, maxScore) {
-  const pct = total / maxScore;
+  const pct = total / Math.max(1, maxScore);
   if (pct >= 0.92) return "2047 Grand Cartographer";
   if (pct >= 0.78) return "Viksit Urban Navigator";
   if (pct >= 0.58) return "Metro Scout";
@@ -46,67 +53,135 @@ function rankForScore(total, maxScore) {
   return "Civic Apprentice";
 }
 
-function shuffle(arr) {
+function todayKey() {
+  return new Date().toISOString().slice(0, 10);
+}
+
+function dailyNumber() {
+  const epoch = new Date("2026-11-30T00:00:00Z").getTime();
+  const now = new Date(`${todayKey()}T00:00:00Z`).getTime();
+  return Math.max(1, Math.floor((now - epoch) / 86400000) + 1);
+}
+
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffle(arr, rng = Math.random) {
   const copy = [...arr];
   for (let i = copy.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
+    const j = Math.floor(rng() * (i + 1));
     [copy[i], copy[j]] = [copy[j], copy[i]];
   }
   return copy;
 }
 
 function pinIcon(cls) {
+  const size = cls.includes("locked") ? 9 : cls.includes("atlas") ? 13 : 18;
   return L.divIcon({
     className: "",
     html: `<div class="${cls}"></div>`,
-    iconSize: [18, 18],
-    iconAnchor: [9, 9],
+    iconSize: [size, size],
+    iconAnchor: [size / 2, size / 2],
   });
+}
+
+function loadSet(key) {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(key) || "[]"));
+  } catch {
+    return new Set();
+  }
+}
+function saveSet(key, set) {
+  localStorage.setItem(key, JSON.stringify([...set]));
 }
 
 // ─── State ────────────────────────────────────────────────────────────────────
 const state = {
-  mode: "play", // "play" | "create"
-  fullDeck: [...CURATED_DECK],
+  view: "play", // "daily" | "play" | "streak" | "atlas" | "create"
+  fullDeck: CURATED_DECK.map((c) => ({
+    difficulty: "easy",
+    clueLevel: "rich",
+    region: "India",
+    ...c,
+  })),
   difficultyFilter: "all",
   rounds: [],
   roundIdx: 0,
   totalScore: 0,
   bestScore: Number(localStorage.getItem("gali_best_score") || 0),
+  streak: 0,
+  bestStreak: Number(localStorage.getItem("gali_best_streak") || 0),
+  streakEnded: false,
   results: [],
   guessLatLng: null,
   isFriendChallenge: false,
 
-  // Image pan/zoom
+  // Hints & Blitz Timer
+  hintsUsed: 0,
+  hintPenalty: 0,
+  blitzEnabled: localStorage.getItem("gali_blitz") === "1",
+  timeLeft: BLITZ_SECONDS,
+  timerHandle: null,
+
+  // Discovery Atlas persistence
+  discovered: loadSet("gali_discovered"),
+
+  // Pan/zoom
   scale: 1,
   tx: 0,
   ty: 0,
 
-  // Create studio state
-  createLoc: { lat: 18.5204, lng: 73.8567, label: "FC Road, Pune, Maharashtra", city: "Pune", state: "Maharashtra" },
+  // Create studio
+  createLoc: { lat: 18.5221, lng: 73.8412, label: "FC Road, Pune, Maharashtra", city: "Pune", state: "Maharashtra" },
   createTier: "2047",
   photoDataUrl: null,
   spend: null,
   lastChallengeUrl: "",
 };
 
-// ─── DOM Elements ─────────────────────────────────────────────────────────────
 const $ = (id) => document.getElementById(id);
 
 const playView = $("play-view");
 const createView = $("create-view");
+const atlasView = $("atlas-view");
 const scoreHud = $("score-hud");
-const navPlay = $("nav-play");
-const navCreate = $("nav-create");
+
+const navButtons = {
+  daily: $("nav-daily"),
+  play: $("nav-play"),
+  streak: $("nav-streak"),
+  atlas: $("nav-atlas"),
+  create: $("nav-create"),
+};
+
+const hudRoundLbl = $("hud-round-lbl");
 const hudRound = $("hud-round");
+const hudScoreLbl = $("hud-score-lbl");
 const hudScore = $("hud-score");
+const hudBestLbl = $("hud-best-lbl");
 const hudBest = $("hud-best");
-const challengeBanner = $("challenge-banner");
+const statTimer = $("stat-timer");
+const hudTimer = $("hud-timer");
+const diffSelect = $("diff-select");
+const modeBanner = $("mode-banner");
+const hintChips = $("hint-chips");
+const hintBtn = $("hint-btn");
 
 const stageViewport = $("stage-viewport");
 const streetCanvas = $("street-canvas");
 const streetImg = $("street-img");
 const mapDock = $("map-dock");
+const mobileMapFab = $("mobile-map-fab");
+const closeMobileMapBtn = $("close-mobile-map");
 const toggleMapSizeBtn = $("toggle-map-size");
 const lockGuessBtn = $("lock-guess-btn");
 
@@ -118,6 +193,7 @@ let guessMap, guessMarker;
 let revealMap, revealLayer;
 let summaryMap, summaryLayer;
 let createMap, createMarker;
+let atlasMap, atlasLayer;
 
 function initGuessMap() {
   guessMap = L.map("guess-map", {
@@ -132,6 +208,7 @@ function initGuessMap() {
 
   guessMap.on("click", (e) => {
     state.guessLatLng = e.latlng;
+    sfx.pin();
     if (!guessMarker) {
       guessMarker = L.marker(e.latlng, { icon: pinIcon("pin-guess") }).addTo(guessMap);
     } else {
@@ -194,7 +271,22 @@ function ensureCreateMap() {
   }
 }
 
-// ─── Pan & Zoom Viewport ──────────────────────────────────────────────────────
+function ensureAtlasMap() {
+  if (!atlasMap) {
+    atlasMap = L.map("atlas-map", {
+      center: INDIA_CENTER,
+      zoom: 5,
+      minZoom: 4,
+      maxZoom: 16,
+      zoomControl: true,
+      attributionControl: false,
+    });
+    L.tileLayer(TILE_URL, { maxZoom: 19 }).addTo(atlasMap);
+    atlasLayer = L.layerGroup().addTo(atlasMap);
+  }
+}
+
+// ─── Pan & Zoom Viewport (Mouse + Touch Pinch) ────────────────────────────────
 function applyStreetTransform() {
   const maxX = ((state.scale - 1) * stageViewport.clientWidth) / 2;
   const maxY = ((state.scale - 1) * stageViewport.clientHeight) / 2;
@@ -211,49 +303,73 @@ function resetStreetView() {
 }
 
 function zoomBy(delta) {
-  state.scale = Math.max(1, Math.min(3.6, state.scale + delta));
+  state.scale = Math.max(1, Math.min(4.0, state.scale + delta));
   applyStreetTransform();
 }
 
 function wireStreetViewport() {
-  let dragging = false;
-  let lastX = 0;
-  let lastY = 0;
+  const pointers = new Map();
+  let lastSingle = null;
+  let pinchStartDist = 0;
+  let pinchStartScale = 1;
 
   stageViewport.addEventListener("pointerdown", (e) => {
-    if (state.scale <= 1) return;
-    dragging = true;
-    lastX = e.clientX;
-    lastY = e.clientY;
-    stageViewport.classList.add("dragging");
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     stageViewport.setPointerCapture(e.pointerId);
+    if (pointers.size === 1) {
+      lastSingle = { x: e.clientX, y: e.clientY };
+      if (state.scale > 1) stageViewport.classList.add("dragging");
+    } else if (pointers.size === 2) {
+      const [a, b] = [...pointers.values()];
+      pinchStartDist = Math.hypot(a.x - b.x, a.y - b.y);
+      pinchStartScale = state.scale;
+      lastSingle = null;
+      stageViewport.classList.remove("dragging");
+    }
   });
+
   stageViewport.addEventListener("pointermove", (e) => {
-    if (!dragging) return;
-    state.tx += e.clientX - lastX;
-    state.ty += e.clientY - lastY;
-    lastX = e.clientX;
-    lastY = e.clientY;
-    applyStreetTransform();
+    if (!pointers.has(e.pointerId)) return;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.size === 2) {
+      const [a, b] = [...pointers.values()];
+      const dist = Math.hypot(a.x - b.x, a.y - b.y);
+      if (pinchStartDist > 0) {
+        state.scale = Math.max(1, Math.min(4.0, pinchStartScale * (dist / pinchStartDist)));
+        applyStreetTransform();
+      }
+    } else if (pointers.size === 1 && lastSingle && state.scale > 1) {
+      state.tx += e.clientX - lastSingle.x;
+      state.ty += e.clientY - lastSingle.y;
+      lastSingle = { x: e.clientX, y: e.clientY };
+      applyStreetTransform();
+    }
   });
-  const stopDrag = () => {
-    dragging = false;
-    stageViewport.classList.remove("dragging");
+
+  const endPtr = (e) => {
+    pointers.delete(e.pointerId);
+    if (pointers.size === 1) {
+      const [rem] = [...pointers.values()];
+      lastSingle = { x: rem.x, y: rem.y };
+    } else {
+      lastSingle = null;
+      stageViewport.classList.remove("dragging");
+    }
   };
-  stageViewport.addEventListener("pointerup", stopDrag);
-  stageViewport.addEventListener("pointercancel", stopDrag);
+  stageViewport.addEventListener("pointerup", endPtr);
+  stageViewport.addEventListener("pointercancel", endPtr);
 
   stageViewport.addEventListener(
     "wheel",
     (e) => {
       e.preventDefault();
-      zoomBy(e.deltaY < 0 ? 0.25 : -0.25);
+      zoomBy(e.deltaY < 0 ? 0.28 : -0.28);
     },
     { passive: false }
   );
 
-  $("zoom-in").addEventListener("click", () => zoomBy(0.45));
-  $("zoom-out").addEventListener("click", () => zoomBy(-0.45));
+  $("zoom-in").addEventListener("click", () => zoomBy(0.5));
+  $("zoom-out").addEventListener("click", () => zoomBy(-0.5));
   $("zoom-reset").addEventListener("click", resetStreetView);
 }
 
@@ -267,10 +383,12 @@ function wireCompareSlider(boxEl, afterEl, dividerEl, handleEl) {
   }
   let dragging = false;
   const move = (e) => {
+    if (boxEl.classList.contains("no-split")) return;
     const r = boxEl.getBoundingClientRect();
     setPct(((e.clientX - r.left) / r.width) * 100);
   };
   boxEl.addEventListener("pointerdown", (e) => {
+    if (boxEl.classList.contains("no-split")) return;
     dragging = true;
     boxEl.setPointerCapture(e.pointerId);
     move(e);
@@ -296,69 +414,220 @@ const setStudioCompare = wireCompareSlider(
   $("studio-handle")
 );
 
-// ─── Game Flow ────────────────────────────────────────────────────────────────
+// ─── Deck Loading & Filters ───────────────────────────────────────────────────
 async function loadExtendedDeck() {
   try {
-    const res = await fetch("assets/deck.json");
-    if (!res.ok) return;
-    const extra = await res.json();
-    if (!Array.isArray(extra) || !extra.length) return;
-    const seen = new Set(CURATED_DECK.map((c) => c.id));
-    state.fullDeck = [
-      ...CURATED_DECK.map((c) => ({ difficulty: "easy", clueLevel: "rich", ...c })),
-      ...extra.filter((e) => e && e.id && !seen.has(e.id)),
-    ];
+    const res = await fetch("assets/deck.json", { cache: "no-store" });
+    if (res.ok) {
+      const extra = await res.json();
+      if (Array.isArray(extra) && extra.length) {
+        const seen = new Set(extra.map((e) => e.id));
+        state.fullDeck = [
+          ...extra,
+          ...CURATED_DECK.filter((c) => !seen.has(c.id)).map((c) => ({
+            difficulty: "easy",
+            clueLevel: "rich",
+            region: "India",
+            ...c,
+          })),
+        ];
+      }
+    }
   } catch {
-    // assets/deck.json optional until batch script runs
+    // Fallback cleanly to CURATED_DECK
+  } finally {
+    updateDifficultyOptions();
   }
-  updateDifficultyOptions();
+}
+
+function getFilteredPool(filter = state.difficultyFilter) {
+  if (filter === "all") return state.fullDeck;
+  if (filter === "northeast") return state.fullDeck.filter((c) => NE_STATES.has(c.state));
+  return state.fullDeck.filter((c) => (c.difficulty || "easy") === filter);
 }
 
 function updateDifficultyOptions() {
-  const sel = $("diff-select");
-  if (!sel) return;
-  const counts = { all: state.fullDeck.length, easy: 0, medium: 0, hard: 0 };
-  for (const item of state.fullDeck) {
-    const d = item.difficulty || "easy";
-    if (counts[d] !== undefined) counts[d]++;
+  const counts = {
+    all: state.fullDeck.length,
+    easy: getFilteredPool("easy").length,
+    medium: getFilteredPool("medium").length,
+    hard: getFilteredPool("hard").length,
+    northeast: getFilteredPool("northeast").length,
+  };
+  diffSelect.options[0].textContent = `All India (${counts.all})`;
+  diffSelect.options[1].textContent = `Easy · Metros (${counts.easy})`;
+  diffSelect.options[2].textContent = `Medium · Tier-2/3 (${counts.medium})`;
+  diffSelect.options[3].textContent = `Hard · Minimal & NE (${counts.hard})`;
+  diffSelect.options[4].textContent = `Northeast Only (${counts.northeast})`;
+  diffSelect.options[1].disabled = counts.easy === 0;
+  diffSelect.options[2].disabled = counts.medium === 0;
+  diffSelect.options[3].disabled = counts.hard === 0;
+  diffSelect.options[4].disabled = counts.northeast === 0;
+
+  if (getFilteredPool(state.difficultyFilter).length === 0) {
+    state.difficultyFilter = "all";
+    diffSelect.value = "all";
   }
-  sel.options[0].textContent = `All India (${counts.all})`;
-  sel.options[1].textContent = `Easy · Metros (${counts.easy})`;
-  sel.options[2].textContent = `Medium · Tier-2/3 (${counts.medium})`;
-  sel.options[3].textContent = `Hard · Minimal & NE (${counts.hard})`;
-  sel.options[2].disabled = counts.medium === 0;
-  sel.options[3].disabled = counts.hard === 0;
 }
 
-function startStandardGame() {
+// ─── Blitz Timer ──────────────────────────────────────────────────────────────
+function stopTimer() {
+  if (state.timerHandle) {
+    clearInterval(state.timerHandle);
+    state.timerHandle = null;
+  }
+}
+
+function startTimerIfEnabled() {
+  stopTimer();
+  const active = state.blitzEnabled && ["play", "daily", "streak"].includes(state.view);
+  statTimer.hidden = !active;
+  if (!active) return;
+
+  state.timeLeft = BLITZ_SECONDS;
+  hudTimer.textContent = `${state.timeLeft}s`;
+  hudTimer.classList.remove("danger");
+
+  state.timerHandle = setInterval(() => {
+    state.timeLeft -= 1;
+    hudTimer.textContent = `${Math.max(0, state.timeLeft)}s`;
+    hudTimer.classList.toggle("danger", state.timeLeft <= 12);
+    if (state.timeLeft <= 0) {
+      stopTimer();
+      if (!state.guessLatLng) {
+        // Default center miss on timeout
+        state.guessLatLng = L.latLng(22.2, 79.0);
+        lockGuess(true);
+      } else {
+        lockGuess(false);
+      }
+    }
+  }, 1000);
+}
+
+// ─── Hints ────────────────────────────────────────────────────────────────────
+function resetHints() {
+  state.hintsUsed = 0;
+  state.hintPenalty = 0;
+  hintChips.innerHTML = "";
+  hintBtn.disabled = false;
+  hintBtn.textContent = `💡 Hint (−${HINT_COSTS[0]})`;
+}
+
+function useHint() {
+  if (state.hintsUsed >= 3 || !revealModal.hidden) return;
+  const item = state.rounds[state.roundIdx];
+  if (!item) return;
+
+  const cost = HINT_COSTS[state.hintsUsed];
+  state.hintPenalty += cost;
+  state.hintsUsed += 1;
+  sfx.hint();
+
+  const chip = document.createElement("div");
+  chip.className = "hint-chip";
+  if (state.hintsUsed === 1) {
+    chip.innerHTML = `<strong>Region</strong>${item.region || "India"}`;
+  } else if (state.hintsUsed === 2) {
+    chip.innerHTML = `<strong>Clue</strong>${(item.clues && item.clues[0]) || "Inspect local vegetation, roofs, and road craft."}`;
+  } else {
+    chip.innerHTML = `<strong>State</strong>${item.state}`;
+  }
+  hintChips.appendChild(chip);
+
+  if (state.hintsUsed >= 3) {
+    hintBtn.disabled = true;
+    hintBtn.textContent = "All Hints Used";
+  } else {
+    hintBtn.textContent = `💡 Hint (−${HINT_COSTS[state.hintsUsed]})`;
+  }
+}
+
+// ─── Starting Game Modes ──────────────────────────────────────────────────────
+function startPlayMode() {
   state.isFriendChallenge = false;
-  challengeBanner.hidden = true;
-  const pool =
-    state.difficultyFilter === "all"
-      ? state.fullDeck
-      : state.fullDeck.filter((c) => (c.difficulty || "easy") === state.difficultyFilter);
-  const source = pool.length ? pool : state.fullDeck;
-  state.rounds = shuffle(source).slice(0, Math.min(ROUNDS_PER_GAME, source.length));
+  state.streakEnded = false;
+  const pool = getFilteredPool(state.difficultyFilter);
+  // Ensure balanced spread across difficulty when playing "All India"
+  let picked;
+  if (state.difficultyFilter === "all" && pool.length >= 10) {
+    const easy = shuffle(getFilteredPool("easy"));
+    const med = shuffle(getFilteredPool("medium"));
+    const hard = shuffle(getFilteredPool("hard"));
+    picked = [...easy.slice(0, 1), ...med.slice(0, 2), ...hard.slice(0, 2)];
+    if (picked.length < ROUNDS_PER_GAME) {
+      const used = new Set(picked.map((x) => x.id));
+      picked.push(...shuffle(pool.filter((x) => !used.has(x.id))).slice(0, ROUNDS_PER_GAME - picked.length));
+    }
+    picked = shuffle(picked);
+  } else {
+    picked = shuffle(pool).slice(0, Math.min(ROUNDS_PER_GAME, pool.length));
+  }
+
+  state.rounds = picked;
   state.roundIdx = 0;
   state.totalScore = 0;
   state.results = [];
   summaryModal.hidden = true;
   revealModal.hidden = true;
-  setMode("play");
+  switchView("play");
+  loadCurrentRound();
+}
+
+function startDailyMode() {
+  state.isFriendChallenge = false;
+  state.streakEnded = false;
+  const day = dailyNumber();
+  const rng = mulberry32(day * 2654435761 + 2047);
+
+  // Pick a deterministic 5-street mix for today
+  const easy = shuffle(getFilteredPool("easy"), rng);
+  const med = shuffle(getFilteredPool("medium"), rng);
+  const hard = shuffle(getFilteredPool("hard"), rng);
+  let picked = [...easy.slice(0, 1), ...med.slice(0, 2), ...hard.slice(0, 2)];
+  if (picked.length < ROUNDS_PER_GAME) {
+    const used = new Set(picked.map((x) => x.id));
+    picked.push(
+      ...shuffle(state.fullDeck.filter((x) => !used.has(x.id)), rng).slice(0, ROUNDS_PER_GAME - picked.length)
+    );
+  }
+  state.rounds = shuffle(picked, rng);
+  state.roundIdx = 0;
+  state.totalScore = 0;
+  state.results = [];
+  summaryModal.hidden = true;
+  revealModal.hidden = true;
+  switchView("daily");
+  loadCurrentRound();
+}
+
+function startStreakMode() {
+  state.isFriendChallenge = false;
+  state.streak = 0;
+  state.streakEnded = false;
+  state.rounds = shuffle(getFilteredPool(state.difficultyFilter));
+  state.roundIdx = 0;
+  state.totalScore = 0;
+  state.results = [];
+  summaryModal.hidden = true;
+  revealModal.hidden = true;
+  switchView("streak");
   loadCurrentRound();
 }
 
 function startChallengeRound(record) {
   state.isFriendChallenge = true;
-  challengeBanner.hidden = false;
+  state.streakEnded = false;
   state.rounds = [
     {
       id: record.id,
       title: record.title,
       city: record.city,
       state: record.state,
+      region: "Custom Street",
       lat: Number(record.lat),
       lng: Number(record.lng),
+      difficulty: "custom",
       captureDate: record.captureDate || "Uploaded photo",
       todayUrl: record.todayUrl,
       futureUrl: record.futureUrl,
@@ -371,20 +640,54 @@ function startChallengeRound(record) {
   state.results = [];
   summaryModal.hidden = true;
   revealModal.hidden = true;
-  setMode("play");
+  switchView("play");
   loadCurrentRound();
 }
 
 function loadCurrentRound() {
   const item = state.rounds[state.roundIdx];
+  if (!item) return;
+
   streetImg.src = item.futureUrl;
   resetStreetView();
+  resetHints();
 
-  hudRound.textContent = state.isFriendChallenge
-    ? "Challenge"
-    : `${state.roundIdx + 1} / ${state.rounds.length}`;
-  hudScore.textContent = state.totalScore.toLocaleString();
-  hudBest.textContent = state.bestScore.toLocaleString();
+  // HUD labels per mode
+  const isStreak = state.view === "streak";
+  const isDaily = state.view === "daily";
+  diffSelect.hidden = isDaily || state.isFriendChallenge;
+
+  if (isStreak) {
+    hudRoundLbl.textContent = "Streak";
+    hudRound.textContent = `🔥 ${state.streak}`;
+    hudRound.className = "val flame";
+    hudScoreLbl.textContent = "Rule";
+    hudScore.textContent = "≤ 140 km";
+    hudBestLbl.textContent = "Best 🔥";
+    hudBest.textContent = String(state.bestStreak);
+    modeBanner.hidden = false;
+    modeBanner.textContent = `🔥 State Streak · Pin within 140 km to survive!`;
+  } else if (isDaily) {
+    hudRoundLbl.textContent = `Daily #${dailyNumber()}`;
+    hudRound.textContent = `${state.roundIdx + 1} / ${state.rounds.length}`;
+    hudRound.className = "val";
+    hudScoreLbl.textContent = "Score";
+    hudScore.textContent = state.totalScore.toLocaleString();
+    hudBestLbl.textContent = "Best";
+    hudBest.textContent = state.bestScore.toLocaleString();
+    modeBanner.hidden = false;
+    modeBanner.textContent = `🗓️ Daily India 2047 #${dailyNumber()} · Same 5 streets for everyone today`;
+  } else {
+    hudRoundLbl.textContent = state.isFriendChallenge ? "Mode" : "Round";
+    hudRound.textContent = state.isFriendChallenge ? "Challenge" : `${state.roundIdx + 1} / ${state.rounds.length}`;
+    hudRound.className = "val";
+    hudScoreLbl.textContent = "Score";
+    hudScore.textContent = state.totalScore.toLocaleString();
+    hudBestLbl.textContent = "Best";
+    hudBest.textContent = state.bestScore.toLocaleString();
+    modeBanner.hidden = !state.isFriendChallenge;
+    if (state.isFriendChallenge) modeBanner.textContent = "🎯 Friend Challenge · Guess where this 2047 street is!";
+  }
 
   state.guessLatLng = null;
   if (guessMarker) {
@@ -394,38 +697,141 @@ function loadCurrentRound() {
   guessMap.setView(INDIA_CENTER, 4);
   lockGuessBtn.disabled = true;
   lockGuessBtn.textContent = "Click India map to place pin";
+  mapDock.classList.remove("mobile-open");
+
+  startTimerIfEnabled();
 }
 
-function lockGuess() {
+// ─── Lock Guess & Reveal ──────────────────────────────────────────────────────
+function lockGuess(timedOut = false) {
   if (!state.guessLatLng || !revealModal.hidden) return;
+  stopTimer();
+  sfx.lock();
+
   const item = state.rounds[state.roundIdx];
-  const distKm = haversineKm(state.guessLatLng.lat, state.guessLatLng.lng, item.lat, item.lng);
-  const pts = scoreFromKm(distKm);
+  const distKm = timedOut ? 2500 : haversineKm(state.guessLatLng.lat, state.guessLatLng.lng, item.lat, item.lng);
+  const basePts = timedOut ? 0 : scoreFromKm(distKm);
+  const speedBonus = !timedOut && state.blitzEnabled && basePts >= 2500 ? Math.round((state.timeLeft / BLITZ_SECONDS) * 500) : 0;
+  const pts = Math.max(0, basePts + speedBonus - state.hintPenalty);
 
-  state.totalScore += pts;
-  state.results.push({ item, guess: state.guessLatLng, distKm, pts });
-  hudScore.textContent = state.totalScore.toLocaleString();
-
-  if (!state.isFriendChallenge && state.totalScore > state.bestScore) {
-    state.bestScore = state.totalScore;
-    localStorage.setItem("gali_best_score", String(state.bestScore));
-    hudBest.textContent = state.bestScore.toLocaleString();
+  // Mark street as discovered in Atlas!
+  if (item.id) {
+    state.discovered.add(item.id);
+    saveSet("gali_discovered", state.discovered);
   }
 
-  // Populate Reveal Modal
+  const survivedStreak = distKm <= 140;
+  if (state.view === "streak") {
+    if (survivedStreak) {
+      state.streak += 1;
+      if (state.streak > state.bestStreak) {
+        state.bestStreak = state.streak;
+        localStorage.setItem("gali_best_streak", String(state.bestStreak));
+      }
+      sfx.great();
+    } else {
+      state.streakEnded = true;
+      sfx.miss();
+    }
+  } else {
+    if (pts >= 4000) sfx.great();
+    else if (pts >= 2000) sfx.ok();
+    else sfx.miss();
+  }
+
+  state.totalScore += pts;
+  state.results.push({ item, guess: state.guessLatLng, distKm, pts, speedBonus, hintPenalty: state.hintPenalty });
+  if (state.view !== "streak") {
+    hudScore.textContent = state.totalScore.toLocaleString();
+    if (!state.isFriendChallenge && state.totalScore > state.bestScore) {
+      state.bestScore = state.totalScore;
+      localStorage.setItem("gali_best_score", String(state.bestScore));
+      hudBest.textContent = state.bestScore.toLocaleString();
+    }
+  } else {
+    hudRound.textContent = `🔥 ${state.streak}`;
+    hudBest.textContent = String(state.bestStreak);
+  }
+
+  // Open Reveal Modal
+  openStreetReveal(item, {
+    guess: state.guessLatLng,
+    distKm,
+    pts,
+    speedBonus,
+    hintPenalty: state.hintPenalty,
+    timedOut,
+    survivedStreak,
+    fromAtlas: false,
+  });
+}
+
+function openStreetReveal(item, meta) {
   const diffTag = item.difficulty ? ` · ${item.difficulty.toUpperCase()}` : "";
-  $("reveal-eyebrow").textContent = state.isFriendChallenge
+  $("reveal-eyebrow").textContent = meta.fromAtlas
+    ? `Discovery Atlas · ${item.region || item.state}${diffTag}`
+    : state.view === "streak"
+    ? `State Streak · ${item.state}${diffTag}`
+    : state.isFriendChallenge
     ? `Friend Challenge · ${item.state}`
     : `Round ${state.roundIdx + 1} of ${state.rounds.length} · ${item.state}${diffTag}`;
-  $("reveal-title").textContent = `${item.title} · ${item.city}`;
-  $("reveal-points").textContent = `+${pts.toLocaleString()} pts`;
-  $("reveal-points").style.color = pts >= 4000 ? "var(--good)" : pts >= 2200 ? "var(--warn)" : "var(--bad)";
-  $("reveal-dist").textContent = formatKm(distKm);
 
-  $("reveal-today-img").src = item.todayUrl;
+  $("reveal-title").textContent = `${item.title} · ${item.city}`;
+
+  const ptsEl = $("reveal-points");
+  const distEl = $("reveal-dist");
+  if (meta.fromAtlas) {
+    ptsEl.textContent = item.state;
+    ptsEl.style.color = "var(--gold)";
+    distEl.textContent = `${item.lat.toFixed(3)}°N, ${item.lng.toFixed(3)}°E`;
+  } else if (state.view === "streak") {
+    ptsEl.textContent = meta.survivedStreak ? `🔥 Streak ${state.streak}!` : `Streak Over (${state.streak})`;
+    ptsEl.style.color = meta.survivedStreak ? "var(--good)" : "var(--bad)";
+    distEl.textContent = meta.timedOut ? "Time expired" : formatKm(meta.distKm);
+  } else {
+    ptsEl.textContent = `+${meta.pts.toLocaleString()} pts`;
+    ptsEl.style.color = meta.pts >= 4000 ? "var(--good)" : meta.pts >= 2000 ? "var(--warn)" : "var(--bad)";
+    distEl.textContent = meta.timedOut ? "Time expired" : formatKm(meta.distKm);
+  }
+
+  // Badges (Region, Difficulty, Speed Bonus, Hint Penalty, Pop)
+  const badges = $("reveal-badges");
+  badges.innerHTML = "";
+  const addTag = (txt, cls = "") => {
+    const s = document.createElement("span");
+    s.className = `tag-pill ${cls}`;
+    s.textContent = txt;
+    badges.appendChild(s);
+  };
+  if (item.region) addTag(item.region, "gold");
+  if (item.difficulty) addTag(item.difficulty.toUpperCase());
+  if (item.pop) addTag(`District pop: ${(item.pop / 1e6).toFixed(2)}M`);
+  if (!meta.fromAtlas && meta.speedBonus > 0) addTag(`+${meta.speedBonus} Speed Bonus`, "good");
+  if (!meta.fromAtlas && meta.hintPenalty > 0) addTag(`−${meta.hintPenalty} Hints`, "bad");
+
+  // Compare Box (Today ↔ 2047 if todayUrl exists, else full crisp 2047 frame)
+  const cmpBox = $("reveal-compare");
+  const cmpControls = $("reveal-compare-controls");
+  const divider = $("reveal-divider");
+  const handle = $("reveal-handle");
   $("reveal-future-img").src = item.futureUrl;
   $("reveal-pill").textContent = "India 2047";
-  setRevealCompare(42);
+
+  if (item.todayUrl) {
+    cmpBox.classList.remove("no-split");
+    cmpControls.hidden = false;
+    divider.hidden = false;
+    handle.hidden = false;
+    $("reveal-today-img").src = item.todayUrl;
+    setRevealCompare(38);
+  } else {
+    cmpBox.classList.add("no-split");
+    cmpControls.hidden = true;
+    divider.hidden = true;
+    handle.hidden = true;
+    $("reveal-today-img").src = item.futureUrl;
+    $("reveal-after-wrap").style.clipPath = "inset(0 0 0 0%)";
+  }
 
   const midBtn = $("reveal-mid-btn");
   if (item.midUrl) {
@@ -448,12 +854,23 @@ function lockGuess() {
     cluesEl.appendChild(li);
   });
 
-  const isLast = state.roundIdx >= state.rounds.length - 1;
-  $("next-round-btn").textContent = state.isFriendChallenge
-    ? "Play Full 5-Round Game →"
-    : isLast
-    ? "See Final Score →"
-    : "Next Street →";
+  const nextBtn = $("next-round-btn");
+  if (meta.fromAtlas) {
+    nextBtn.textContent = "Back to Atlas";
+    nextBtn.onclick = () => { revealModal.hidden = true; };
+    $("reveal-footer-note").textContent = "Click any golden beacon on the Atlas to revisit a street";
+  } else {
+    nextBtn.onclick = advanceRound;
+    $("reveal-footer-note").textContent = "Press Space or Enter to continue";
+    if (state.view === "streak") {
+      nextBtn.textContent = state.streakEnded ? "See Streak Summary →" : "Next Street 🔥 →";
+    } else if (state.isFriendChallenge) {
+      nextBtn.textContent = "Play Full 5-Round Game →";
+    } else {
+      const isLast = state.roundIdx >= state.rounds.length - 1;
+      nextBtn.textContent = isLast ? "See Final Score →" : "Next Street →";
+    }
+  }
 
   revealModal.hidden = false;
 
@@ -461,12 +878,16 @@ function lockGuess() {
     ensureRevealMap();
     revealMap.invalidateSize();
     revealLayer.clearLayers();
-    const gPt = [state.guessLatLng.lat, state.guessLatLng.lng];
     const tPt = [item.lat, item.lng];
-    L.marker(gPt, { icon: pinIcon("pin-guess") }).addTo(revealLayer).bindTooltip("Your guess");
     L.marker(tPt, { icon: pinIcon("pin-true") }).addTo(revealLayer).bindTooltip(item.city);
-    L.polyline([gPt, tPt], { color: "#f0953c", weight: 2.5, dashArray: "6 6" }).addTo(revealLayer);
-    revealMap.fitBounds([gPt, tPt], { padding: [36, 36], maxZoom: 12 });
+    if (meta.guess && !meta.fromAtlas) {
+      const gPt = [meta.guess.lat, meta.guess.lng];
+      L.marker(gPt, { icon: pinIcon("pin-guess") }).addTo(revealLayer).bindTooltip("Your guess");
+      L.polyline([gPt, tPt], { color: "#f0953c", weight: 2.5, dashArray: "6 6" }).addTo(revealLayer);
+      revealMap.fitBounds([gPt, tPt], { padding: [36, 36], maxZoom: 12 });
+    } else {
+      revealMap.setView(tPt, 9);
+    }
   });
 }
 
@@ -476,7 +897,16 @@ function advanceRound() {
     const url = new URL(window.location.href);
     url.searchParams.delete("challenge");
     window.history.replaceState({}, "", url);
-    startStandardGame();
+    startPlayMode();
+    return;
+  }
+  if (state.view === "streak") {
+    if (state.streakEnded || state.roundIdx >= state.rounds.length - 1) {
+      showSummary();
+    } else {
+      state.roundIdx += 1;
+      loadCurrentRound();
+    }
     return;
   }
   if (state.roundIdx < state.rounds.length - 1) {
@@ -488,12 +918,28 @@ function advanceRound() {
 }
 
 function showSummary() {
-  const maxScore = state.rounds.length * 5000;
+  const isStreak = state.view === "streak";
+  const isDaily = state.view === "daily";
+  const maxScore = state.results.length * 5000;
   const avgKm =
     state.results.reduce((s, r) => s + r.distKm, 0) / Math.max(1, state.results.length);
-  $("summary-rank").textContent = rankForScore(state.totalScore, maxScore);
-  $("summary-total").textContent = `${state.totalScore.toLocaleString()} / ${maxScore.toLocaleString()}`;
-  $("summary-avg").textContent = `Avg error: ${formatKm(avgKm)}`;
+
+  $("summary-rank").textContent = isStreak
+    ? `Best Streak: 🔥 ${state.bestStreak}`
+    : isDaily
+    ? `Daily Challenge #${dailyNumber()} · ${rankForScore(state.totalScore, maxScore)}`
+    : rankForScore(state.totalScore, maxScore);
+
+  $("summary-title").textContent = isStreak
+    ? `State Streak: ${state.streak} in a row!`
+    : isDaily
+    ? `Daily India 2047 #${dailyNumber()} Complete`
+    : "India 2047 Expedition Complete";
+
+  $("summary-total").textContent = isStreak
+    ? `🔥 ${state.streak} Streak`
+    : `${state.totalScore.toLocaleString()} / ${maxScore.toLocaleString()}`;
+  $("summary-avg").textContent = `Avg error: ${formatKm(avgKm)} · ${state.discovered.size}/${state.fullDeck.length} India discovered`;
 
   const list = $("summary-list");
   list.innerHTML = "";
@@ -531,31 +977,102 @@ function showSummary() {
 }
 
 function buildShareScoreText() {
-  const maxScore = state.rounds.length * 5000;
+  const maxScore = state.results.length * 5000;
   const bars = state.results
     .map((r) => (r.pts >= 4500 ? "🟩" : r.pts >= 3000 ? "🟨" : r.pts >= 1500 ? "🟧" : "🟥"))
     .join("");
-  return `Gali Guessr 2047 🇮🇳\n${bars} ${state.totalScore.toLocaleString()}/${maxScore.toLocaleString()}\n${rankForScore(
-    state.totalScore,
-    maxScore
-  )}\n${window.location.origin}${window.location.pathname}`;
+  const title =
+    state.view === "daily"
+      ? `Gali Guessr 2047 🇮🇳 Daily #${dailyNumber()}`
+      : state.view === "streak"
+      ? `Gali Guessr 2047 🔥 State Streak: ${state.streak}`
+      : `Gali Guessr 2047 🇮🇳`;
+  return `${title}\n${bars} ${state.totalScore.toLocaleString()}/${maxScore.toLocaleString()}\n${state.discovered.size}/${state.fullDeck.length} Indian streets discovered\n${window.location.origin}${window.location.pathname}`;
 }
 
-// ─── Mode Switching ───────────────────────────────────────────────────────────
-function setMode(mode) {
-  state.mode = mode;
-  const isPlay = mode === "play";
-  playView.hidden = !isPlay;
-  scoreHud.hidden = !isPlay;
-  createView.hidden = isPlay;
-  navPlay.classList.toggle("active", isPlay);
-  navCreate.classList.toggle("active", !isPlay);
+// ─── Discovery Atlas ──────────────────────────────────────────────────────────
+function renderAtlas() {
+  ensureAtlasMap();
+  atlasMap.invalidateSize();
+  atlasLayer.clearLayers();
 
-  if (isPlay) {
-    requestAnimationFrame(() => guessMap?.invalidateSize());
-  } else {
+  const q = ($("atlas-search").value || "").trim().toLowerCase();
+  const discoveredItems = state.fullDeck.filter((c) => state.discovered.has(c.id));
+  const litStates = new Set(discoveredItems.map((c) => c.state));
+
+  $("atlas-discovered").textContent = String(discoveredItems.length);
+  $("atlas-total").textContent = String(state.fullDeck.length);
+  $("atlas-states").textContent = String(litStates.size);
+
+  // Plot all streets: golden clickable beacons for discovered, subtle muted dots for undiscovered fog-of-war
+  for (const item of state.fullDeck) {
+    const unlocked = state.discovered.has(item.id);
+    const marker = L.marker([item.lat, item.lng], {
+      icon: pinIcon(unlocked ? "pin-atlas" : "pin-atlas-locked"),
+    }).addTo(atlasLayer);
+    if (unlocked) {
+      marker.bindTooltip(`${item.city}, ${item.state} (click to inspect)`);
+      marker.on("click", () => openStreetReveal(item, { fromAtlas: true }));
+    } else {
+      marker.bindTooltip("Undiscovered 2047 street — play to unlock!");
+    }
+  }
+
+  const list = $("atlas-list");
+  list.innerHTML = "";
+  const shown = discoveredItems.filter(
+    (c) => !q || `${c.city} ${c.state} ${c.title} ${c.region}`.toLowerCase().includes(q)
+  );
+  if (!shown.length) {
+    list.innerHTML = `<div style="font-size:13px;color:var(--muted);padding:8px 2px;">${
+      discoveredItems.length
+        ? "No discovered streets match your search."
+        : "Play your first round to light up cities on your India 2047 Atlas!"
+    }</div>`;
+    return;
+  }
+
+  shown.forEach((item) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "atlas-item";
+    btn.innerHTML = `
+      <img src="${item.futureUrl}" alt="${item.city}" loading="lazy" />
+      <div>
+        <div style="font-weight:600;font-size:13px;">${item.city}</div>
+        <div style="font-size:11.5px;color:var(--muted)">${item.state} · ${(item.difficulty || "easy").toUpperCase()}</div>
+      </div>
+    `;
+    btn.addEventListener("click", () => {
+      atlasMap.setView([item.lat, item.lng], 9);
+      openStreetReveal(item, { fromAtlas: true });
+    });
+    list.appendChild(btn);
+  });
+}
+
+// ─── View Switching ───────────────────────────────────────────────────────────
+function switchView(view) {
+  state.view = view;
+  const isGame = ["play", "daily", "streak"].includes(view);
+  playView.hidden = !isGame;
+  scoreHud.hidden = !isGame;
+  atlasView.hidden = view !== "atlas";
+  createView.hidden = view !== "create";
+
+  Object.entries(navButtons).forEach(([k, btn]) => btn.classList.toggle("active", k === view));
+
+  if (!isGame) {
+    stopTimer();
     revealModal.hidden = true;
     summaryModal.hidden = true;
+  }
+
+  if (isGame) {
+    requestAnimationFrame(() => guessMap?.invalidateSize());
+  } else if (view === "atlas") {
+    requestAnimationFrame(renderAtlas);
+  } else if (view === "create") {
     requestAnimationFrame(() => {
       ensureCreateMap();
       createMap.invalidateSize();
@@ -621,7 +1138,6 @@ async function searchAddress() {
       results = data.results || [];
     }
   } catch {
-    // Fallback directly to OSM Photon if worker isn't connected yet
     const res = await fetch(
       `https://photon.komoot.io/api/?q=${encodeURIComponent(q + ", India")}&limit=5&lat=22.5&lon=79.0`
     );
@@ -669,7 +1185,6 @@ function handlePhotoFile(file) {
   reader.onload = () => {
     const img = new Image();
     img.onload = () => {
-      // Resize cleanly to <= 1280px wide JPEG for fast upload
       const maxW = 1280;
       const ratio = Math.min(1, maxW / img.width);
       const canvas = document.createElement("canvas");
@@ -693,7 +1208,7 @@ async function generateCustomStreet() {
 
   statusEl.hidden = false;
   statusEl.className = "status-msg";
-  statusEl.textContent = `Generating your street in ${state.createTier} via flagship model (~12–18 sec)…`;
+  statusEl.textContent = `Generating your street in ${state.createTier} (~12–18 sec)…`;
   genBtn.disabled = true;
 
   try {
@@ -712,9 +1227,7 @@ async function generateCustomStreet() {
     });
 
     const data = await res.json();
-    if (!res.ok) {
-      throw new Error(data.error || `Request failed (${res.status})`);
-    }
+    if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
 
     $("studio-res-eyebrow").textContent = data.cached
       ? `Cached Hit ($0) · ${data.state}`
@@ -747,10 +1260,45 @@ async function generateCustomStreet() {
 
 // ─── Wire Events & Boot ───────────────────────────────────────────────────────
 function wireUI() {
-  navPlay.addEventListener("click", () => setMode("play"));
-  navCreate.addEventListener("click", () => setMode("create"));
-  $("reveal-create-btn").addEventListener("click", () => setMode("create"));
-  $("summary-create-btn").addEventListener("click", () => setMode("create"));
+  navButtons.daily.addEventListener("click", startDailyMode);
+  navButtons.play.addEventListener("click", startPlayMode);
+  navButtons.streak.addEventListener("click", startStreakMode);
+  navButtons.atlas.addEventListener("click", () => switchView("atlas"));
+  navButtons.create.addEventListener("click", () => switchView("create"));
+
+  $("reveal-create-btn").addEventListener("click", () => switchView("create"));
+  $("summary-atlas-btn").addEventListener("click", () => {
+    summaryModal.hidden = true;
+    switchView("atlas");
+  });
+
+  diffSelect.addEventListener("change", () => {
+    state.difficultyFilter = diffSelect.value;
+    if (state.view === "streak") startStreakMode();
+    else startPlayMode();
+  });
+
+  const timerBtn = $("timer-toggle-btn");
+  timerBtn.classList.toggle("on", state.blitzEnabled);
+  timerBtn.addEventListener("click", () => {
+    state.blitzEnabled = !state.blitzEnabled;
+    localStorage.setItem("gali_blitz", state.blitzEnabled ? "1" : "0");
+    timerBtn.classList.toggle("on", state.blitzEnabled);
+    if (["play", "daily", "streak"].includes(state.view) && revealModal.hidden) {
+      startTimerIfEnabled();
+    }
+  });
+
+  const soundBtn = $("sound-toggle-btn");
+  soundBtn.classList.toggle("on", !sfx.muted);
+  soundBtn.textContent = sfx.muted ? "MUTE" : "SFX";
+  soundBtn.addEventListener("click", () => {
+    const muted = sfx.toggleMute();
+    soundBtn.classList.toggle("on", !muted);
+    soundBtn.textContent = muted ? "MUTE" : "SFX";
+  });
+
+  hintBtn.addEventListener("click", useHint);
 
   toggleMapSizeBtn.addEventListener("click", () => {
     const exp = mapDock.classList.toggle("expanded");
@@ -758,9 +1306,21 @@ function wireUI() {
     setTimeout(() => guessMap.invalidateSize(), 230);
   });
 
-  lockGuessBtn.addEventListener("click", lockGuess);
-  $("next-round-btn").addEventListener("click", advanceRound);
-  $("play-again-btn").addEventListener("click", startStandardGame);
+  mobileMapFab.addEventListener("click", () => {
+    mapDock.classList.add("mobile-open");
+    closeMobileMapBtn.style.display = "inline-block";
+    requestAnimationFrame(() => guessMap.invalidateSize());
+  });
+  closeMobileMapBtn.addEventListener("click", () => {
+    mapDock.classList.remove("mobile-open");
+  });
+
+  lockGuessBtn.addEventListener("click", () => lockGuess(false));
+  $("play-again-btn").addEventListener("click", () => {
+    if (state.view === "streak") startStreakMode();
+    else if (state.view === "daily") startPlayMode();
+    else startPlayMode();
+  });
 
   $("copy-score-btn").addEventListener("click", async () => {
     await navigator.clipboard.writeText(buildShareScoreText());
@@ -771,6 +1331,7 @@ function wireUI() {
   document.querySelectorAll("[data-cmp]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const item = state.rounds[state.roundIdx];
+      if (!item) return;
       $("reveal-future-img").src = item.futureUrl;
       $("reveal-pill").textContent = "India 2047";
       setRevealCompare(Number(btn.dataset.cmp));
@@ -780,6 +1341,8 @@ function wireUI() {
   document.querySelectorAll("[data-scmp]").forEach((btn) => {
     btn.addEventListener("click", () => setStudioCompare(Number(btn.dataset.scmp)));
   });
+
+  $("atlas-search").addEventListener("input", renderAtlas);
 
   // Create studio controls
   $("addr-search-btn").addEventListener("click", searchAddress);
@@ -826,25 +1389,29 @@ function wireUI() {
     refreshSpendStatus();
   });
 
-  const diffSelect = $("diff-select");
-  if (diffSelect) {
-    diffSelect.addEventListener("change", () => {
-      state.difficultyFilter = diffSelect.value;
-      startStandardGame();
-    });
-  }
-
   // Keyboard shortcuts
   window.addEventListener("keydown", (e) => {
-    if (state.mode !== "play" || e.target.tagName === "INPUT") return;
+    if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+    if (!["play", "daily", "streak"].includes(state.view)) return;
+
     if (e.code === "Space" || e.code === "Enter") {
       if (!revealModal.hidden) {
         e.preventDefault();
-        advanceRound();
+        $("next-round-btn").click();
       } else if (summaryModal.hidden && state.guessLatLng) {
         e.preventDefault();
-        lockGuess();
+        lockGuess(false);
       }
+    } else if (e.key === "h" || e.key === "H") {
+      if (revealModal.hidden && summaryModal.hidden) useHint();
+    } else if (e.key === "m" || e.key === "M") {
+      toggleMapSizeBtn.click();
+    } else if (e.key === "+" || e.key === "=") {
+      zoomBy(0.45);
+    } else if (e.key === "-") {
+      zoomBy(-0.45);
+    } else if (e.key === "0") {
+      resetStreetView();
     }
   });
 }
@@ -856,22 +1423,20 @@ async function boot() {
   setStudioCompare(38);
   await loadExtendedDeck();
 
-  // Check if opening a ?challenge=<id> link
   const params = new URLSearchParams(window.location.search);
   const challengeId = params.get("challenge");
   if (challengeId) {
     try {
       const res = await fetch(apiUrl(`/api/challenge/${encodeURIComponent(challengeId)}`));
       if (res.ok) {
-        const rec = await res.json();
-        startChallengeRound(rec);
+        startChallengeRound(await res.json());
         return;
       }
     } catch {
-      // Fall through to standard curated game
+      // Fall through to standard Play mode
     }
   }
-  startStandardGame();
+  startPlayMode();
 }
 
 boot();

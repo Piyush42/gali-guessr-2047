@@ -7,11 +7,15 @@ A standalone GeoGuessr-style game set in a visionary, 4× wealthier India of 204
 Players can also enter **any Indian address** (via Google Street View Static API or photo upload fallback) to generate their own street in **2037 (+1 doubling)** or **2047 (+2 doublings)** and share a playable challenge link.
 
 ## Features
-- **6-city curated 2047 launch deck ($0/play):** Bengaluru (Indiranagar), Varanasi (Godowlia), Mumbai (Marine Lines), Kolkata (Esplanade), New Delhi (Tolstoy Rd / Janpath), Chennai (Club House Rd).
-- **Pan & zoom inspection + expandable India map** (Leaflet) with GeoGuessr distance scoring (0–5,000 pts/round).
-- **Today ↔ 2047 reveal slider** (plus `+1 Doubling (~2037)` where available).
-- **Create Your Street Studio:** Address search (Google Geocoding or free OSM Photon fallback), Google Street View auto-fetch slot + photo upload fallback, and playable `?challenge=<id>` share links.
-- **Hard $80.00 spend cap:** Built into the Cloudflare Worker (`GET /api/spend`). Automatically pauses new paid generations at $80 so you never overspend; cached streets and the curated game keep working for free.
+- **526-street All-India 2047 deck ($0/play):** Covers all **36 States & Union Territories** — 96 Easy metro landmarks, 247 Medium Tier-2/3 cities (Lucknow, Kolhapur, Madurai, Mysuru, Jodhpur, Ujjain, Ranchi, etc.), and 183 Hard minimal-clue towns & hills including **114 Northeast locations** across all 8 NE states.
+- **5 Playable Modes:**
+  - **Daily Challenge:** Shared date-seeded 5-round All-India challenge.
+  - **Expedition (Play):** 5-round mode with working difficulty filters (`All India`, `Easy · Metros`, `Medium · Tier-2/3`, `Hard · Minimal & NE`, `Northeast Only`).
+  - **State Streak:** Endless survival mode (`≤ 140 km` to stay alive) with best-streak persistence.
+  - **Discovery Atlas:** Fog-of-war map of all 526 Indian streets; unlock cities as you play or explore.
+  - **Your Street Studio:** Enter any Indian address, generate 2037 or 2047 street views via `fal.ai`, and share `?challenge=<id>` links.
+- **Gameplay Polish:** 3-stage progressive Hints (`Region`, `Clue`, `State`), optional `60s` Blitz Timer with speed bonus (`+500`), Web Audio sound effects (`SFX`/`MUTE`), touch pinch-to-zoom, collapsible mobile map sheet, and Today ↔ 2047 curtain reveal slider (475 streets have real Today photos!).
+- **Hard $80.00 spend cap:** Built into the Cloudflare Worker (`GET /api/spend`). Automatically pauses new paid generations at $80 so you never overspend; cached streets and the 526-street game keep working for free.
 
 ## Run locally
 ```bash
