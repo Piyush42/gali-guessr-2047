@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Gali Guessr 2047 — Find Where It Is in India of 2047</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top HUD -->
+  <header class="hud-top">
+    <div class="brand-pill">
+      <div class="brand-mark">47</div>
+      <div class="brand-title">Gali Guessr <span>2047</span></div>
+    </div>
+
+    <nav class="nav-pills" aria-label="Game mode">
+      <button class="nav-btn active" id="nav-play" type="button">Play 2047</button>
+      <button class="nav-btn" id="nav-create" type="button">Put Your Street in 2047</button>
+    </nav>
+
+    <div class="score-hud" id="score-hud">
+      <div class="stat">
+        <span class="lbl">Round</span>
+        <span class="val" id="hud-round">1 / 5</span>
+      </div>
+      <div class="stat">
+        <span class="lbl">Score</span>
+        <span class="val gold" id="hud-score">0</span>
+      </div>
+      <div class="stat">
+        <span class="lbl">Best</span>
+        <span class="val" id="hud-best">0</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Play Mode: Full-bleed 2047 Street Viewport -->
+  <main id="play-view">
+    <div class="stage-viewport" id="stage-viewport">
+      <div class="street-canvas" id="street-canvas">
+        <img id="street-img" alt="India 2047 street scene" />
+      </div>
+    </div>
+    <div class="vignette"></div>
+
+    <div class="challenge-banner" id="challenge-banner" hidden>
+      Friend Challenge · Guess where this 2047 street is!
+    </div>
+
+    <div class="zoom-bar">
+      <button class="icon-btn" id="zoom-out" type="button" title="Zoom out">−</button>
+      <button class="icon-btn" id="zoom-in" type="button" title="Zoom in">+</button>
+      <button class="icon-btn" id="zoom-reset" type="button" title="Reset view">↺</button>
+      <span class="zoom-hint">Scroll or drag to inspect scripts, transit &amp; architecture</span>
+    </div>
+
+    <!-- Expandable India Pin-Drop Map -->
+    <aside class="map-dock" id="map-dock">
+      <div class="map-dock-head">
+        <strong>Drop Pin · India 2047</strong>
+        <button class="mini-btn" id="toggle-map-size" type="button">Expand</button>
+      </div>
+      <div class="map-box" id="guess-map"></div>
+      <button class="primary-btn" id="lock-guess-btn" type="button" disabled>
+        Click India map to place pin
+      </button>
+    </aside>
+  </main>
+
+  <!-- Round Reveal Modal -->
+  <section class="overlay-backdrop" id="reveal-modal" hidden>
+    <div class="modal-card">
+      <div class="reveal-head">
+        <div>
+          <div class="reveal-eyebrow" id="reveal-eyebrow">Round 1 · Karnataka</div>
+          <h2 class="reveal-title" id="reveal-title">100 Feet Rd, Indiranagar · Bengaluru</h2>
+        </div>
+        <div class="reveal-score-box">
+          <div class="reveal-points" id="reveal-points">+4,820 pts</div>
+          <div class="reveal-dist" id="reveal-dist">3.2 km away</div>
+        </div>
+      </div>
+
+      <div class="reveal-grid">
+        <div>
+          <div class="compare-box" id="reveal-compare">
+            <img id="reveal-today-img" alt="Street today" />
+            <div class="compare-after" id="reveal-after-wrap">
+              <img id="reveal-future-img" alt="Street in 2047" />
+            </div>
+            <span class="compare-pill" id="reveal-pill">India 2047</span>
+            <div class="compare-divider" id="reveal-divider"></div>
+            <div class="compare-handle" id="reveal-handle">◂▸</div>
+          </div>
+          <div class="compare-controls">
+            <div class="btn-group">
+              <button class="mini-btn" data-cmp="100" type="button">Today</button>
+              <button class="mini-btn" id="reveal-mid-btn" type="button" hidden>+1 Doubling (~2037)</button>
+              <button class="mini-btn" data-cmp="42" type="button">Split</button>
+              <button class="mini-btn" data-cmp="0" type="button">+2 Doublings (2047)</button>
+            </div>
+            <span style="font-size:11.5px;color:var(--muted)">Drag curtain to compare Today vs 2047</span>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div class="reveal-map" id="reveal-map"></div>
+          <div class="info-block">
+            <h4>What changed by 2047</h4>
+            <div id="reveal-changes"></div>
+          </div>
+          <div class="info-block" id="reveal-clues-wrap">
+            <h4>2047 Clues in this frame</h4>
+            <ul class="clue-list" id="reveal-clues"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <span style="font-size:12.5px;color:var(--muted)" id="reveal-footer-note">Press Space or Enter for the next street</span>
+        <div class="btn-group">
+          <button class="secondary-btn" id="reveal-create-btn" type="button">Try Your Own Street</button>
+          <button class="primary-btn" id="next-round-btn" type="button" style="width:auto;padding-inline:22px;">Next Street →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- End-of-Game Summary Modal -->
+  <section class="overlay-backdrop" id="summary-modal" hidden>
+    <div class="modal-card">
+      <div class="reveal-head">
+        <div>
+          <div class="reveal-eyebrow" id="summary-rank">Viksit Navigator</div>
+          <h2 class="reveal-title">India 2047 Expedition Complete</h2>
+        </div>
+        <div class="reveal-score-box">
+          <div class="reveal-points" id="summary-total">0 / 25,000</div>
+          <div class="reveal-dist" id="summary-avg">Avg error —</div>
+        </div>
+      </div>
+
+      <div class="reveal-grid">
+        <div class="summary-list" id="summary-list"></div>
+        <div class="reveal-map" id="summary-map" style="height:280px;"></div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="secondary-btn" id="copy-score-btn" type="button">Copy Share Score</button>
+        <div class="btn-group">
+          <button class="secondary-btn" id="summary-create-btn" type="button">Put Your Street in 2047</button>
+          <button class="primary-btn" id="play-again-btn" type="button" style="width:auto;padding-inline:22px;">Play Again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Create / Challenge Studio -->
+  <section class="studio-view" id="create-view" hidden>
+    <div class="studio-wrap">
+      <div class="studio-panel">
+        <div>
+          <div class="reveal-eyebrow">Create a 2047 Challenge</div>
+          <h2>Put Your Street in 2047</h2>
+        </div>
+        <p class="studio-sub">
+          Enter any Indian address to see what your road looks like after one or two GDP doublings, then send the link to friends and see if they can guess where it is.
+        </p>
+
+        <div class="spend-card" id="spend-card">
+          <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <strong id="spend-model">Model: fal-ai/nano-banana-pro/edit</strong>
+            <span style="font-family:var(--mono)" id="spend-numbers">Checking budget…</span>
+          </div>
+          <div class="spend-bar"><div class="spend-fill" id="spend-fill" style="width:0%"></div></div>
+          <div style="font-size:11.5px;color:var(--muted)" id="spend-note">
+            Hard-paused automatically at $80.00 spend. Curated 2047 game &amp; cached streets stay free.
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="addr-input">1. Find your Indian address</label>
+          <div style="display:flex;gap:8px;">
+            <input class="text-input" id="addr-input" type="text" placeholder="e.g. FC Road Pune, Connaught Place, Bandra West…" />
+            <button class="secondary-btn" id="addr-search-btn" type="button">Find</button>
+          </div>
+          <div class="search-results" id="addr-results"></div>
+        </div>
+
+        <div class="field">
+          <label>Confirm pin on India map</label>
+          <div class="create-map" id="create-map"></div>
+        </div>
+
+        <div class="field">
+          <label>2. Pick future tier</label>
+          <div class="tier-row">
+            <button class="tier-opt active" data-tier="2047" type="button">
+              <strong>+2 Doublings · 2047</strong>
+              <span>~$40k PPP · Visionary Indian architecture</span>
+            </button>
+            <button class="tier-opt" data-tier="2037" type="button">
+              <strong>+1 Doubling · ~2037</strong>
+              <span>~$20k PPP · Clean civic catch-up</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="field" id="photo-fallback-field">
+          <label for="photo-input">3. Street photo <span id="photo-mode-tag">(fallback until Google Street View key is added)</span></label>
+          <label class="dropzone" id="photo-dropzone" for="photo-input">
+            <div>Click or drop a street photo (JPG / PNG / WebP, max 5 MB)</div>
+            <img id="photo-preview" alt="Uploaded street preview" hidden />
+          </label>
+          <input id="photo-input" type="file" accept="image/jpeg,image/png,image/webp" hidden />
+        </div>
+
+        <button class="primary-btn" id="generate-btn" type="button">
+          Generate My Street in 2047
+        </button>
+
+        <div class="status-msg" id="create-status" hidden></div>
+      </div>
+
+      <!-- Result / Share Preview -->
+      <div class="studio-panel" id="studio-result-panel">
+        <div>
+          <div class="reveal-eyebrow" id="studio-res-eyebrow">Preview</div>
+          <h2 id="studio-res-title">See how your street transforms</h2>
+        </div>
+        <div class="compare-box" id="studio-compare">
+          <img id="studio-today-img" src="assets/streets/bengaluru_today.png" alt="Street today" />
+          <div class="compare-after" id="studio-after-wrap">
+            <img id="studio-future-img" src="assets/streets/bengaluru_2047.jpg" alt="Street in 2047" />
+          </div>
+          <span class="compare-pill" id="studio-pill">India 2047</span>
+          <div class="compare-divider" id="studio-divider"></div>
+          <div class="compare-handle" id="studio-handle">◂▸</div>
+        </div>
+        <div class="compare-controls">
+          <div class="btn-group">
+            <button class="mini-btn" data-scmp="100" type="button">Today</button>
+            <button class="mini-btn" data-scmp="42" type="button">Split</button>
+            <button class="mini-btn" data-scmp="0" type="button">2047</button>
+          </div>
+          <span style="font-size:11.5px;color:var(--muted)">Drag to compare</span>
+        </div>
+
+        <div class="field" id="share-block" hidden>
+          <label>Playable friend challenge link</label>
+          <div class="share-box">
+            <input class="text-input" id="share-url-input" type="text" readonly />
+            <button class="secondary-btn" id="copy-challenge-btn" type="button">Copy</button>
+            <button class="primary-btn" id="play-challenge-btn" type="button" style="width:auto;">Play It</button>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <h4>API Endpoint</h4>
+          <p style="margin:0 0 8px;font-size:12.5px;color:var(--muted)">
+            Point this to your deployed Cloudflare Worker URL (leave blank to use same-origin <code>/api</code> locally).
+          </p>
+          <div class="share-box">
+            <input class="text-input" id="api-base-input" type="url" placeholder="https://gali-guessr-2047-api.<you>.workers.dev" />
+            <button class="secondary-btn" id="save-api-btn" type="button">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

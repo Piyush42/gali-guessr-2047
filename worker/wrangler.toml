@@ -1,0 +1,31 @@
+name = "gali-guessr-2047-api"
+main = "src/index.js"
+compatibility_date = "2025-11-01"
+
+[vars]
+# Flagship quality by default ($0.15/image).
+# Once spend hits $80 (8000 cents), the Worker hard-pauses new paid calls.
+# To downgrade later, change MODEL_ID to "fal-ai/flux-pro/kontext" and COST_PER_IMAGE_CENTS to "4"
+# (or "fal-ai/nano-banana-2/edit" and "8"), raise BUDGET_CAP_CENTS, and run `npm run deploy`.
+MODEL_ID = "fal-ai/nano-banana-pro/edit"
+COST_PER_IMAGE_CENTS = "15"
+BUDGET_CAP_CENTS = "8000"
+DAILY_IP_LIMIT = "4"
+ALLOWED_ORIGIN = "*"
+
+# Create once with:
+#   npx wrangler kv namespace create STATE
+#   npx wrangler r2 bucket create gali-guessr-2047-images
+# Then replace the placeholder IDs below.
+[[kv_namespaces]]
+binding = "STATE"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "gali-guessr-2047-images"
+
+# Secrets (set via `npx wrangler secret put <NAME>`):
+#   FAL_KEY              (required)
+#   GOOGLE_MAPS_API_KEY  (optional: enables automatic Google Street View Static + Geocoding)
+#   ADMIN_TOKEN          (optional: allows POST /api/admin/reset-cap if needed)
