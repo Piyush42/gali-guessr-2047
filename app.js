@@ -67,6 +67,8 @@ function pinIcon(cls) {
 // ─── State ────────────────────────────────────────────────────────────────────
 const state = {
   mode: "play", // "play" | "create"
+  fullDeck: [...CURATED_DECK],
+  difficultyFilter: "all",
   rounds: [],
   roundIdx: 0,
   totalScore: 0,
@@ -295,10 +297,48 @@ const setStudioCompare = wireCompareSlider(
 );
 
 // ─── Game Flow ────────────────────────────────────────────────────────────────
+async function loadExtendedDeck() {
+  try {
+    const res = await fetch("assets/deck.json");
+    if (!res.ok) return;
+    const extra = await res.json();
+    if (!Array.isArray(extra) || !extra.length) return;
+    const seen = new Set(CURATED_DECK.map((c) => c.id));
+    state.fullDeck = [
+      ...CURATED_DECK.map((c) => ({ difficulty: "easy", clueLevel: "rich", ...c })),
+      ...extra.filter((e) => e && e.id && !seen.has(e.id)),
+    ];
+  } catch {
+    // assets/deck.json optional until batch script runs
+  }
+  updateDifficultyOptions();
+}
+
+function updateDifficultyOptions() {
+  const sel = $("diff-select");
+  if (!sel) return;
+  const counts = { all: state.fullDeck.length, easy: 0, medium: 0, hard: 0 };
+  for (const item of state.fullDeck) {
+    const d = item.difficulty || "easy";
+    if (counts[d] !== undefined) counts[d]++;
+  }
+  sel.options[0].textContent = `All India (${counts.all})`;
+  sel.options[1].textContent = `Easy · Metros (${counts.easy})`;
+  sel.options[2].textContent = `Medium · Tier-2/3 (${counts.medium})`;
+  sel.options[3].textContent = `Hard · Minimal & NE (${counts.hard})`;
+  sel.options[2].disabled = counts.medium === 0;
+  sel.options[3].disabled = counts.hard === 0;
+}
+
 function startStandardGame() {
   state.isFriendChallenge = false;
   challengeBanner.hidden = true;
-  state.rounds = shuffle(CURATED_DECK).slice(0, ROUNDS_PER_GAME);
+  const pool =
+    state.difficultyFilter === "all"
+      ? state.fullDeck
+      : state.fullDeck.filter((c) => (c.difficulty || "easy") === state.difficultyFilter);
+  const source = pool.length ? pool : state.fullDeck;
+  state.rounds = shuffle(source).slice(0, Math.min(ROUNDS_PER_GAME, source.length));
   state.roundIdx = 0;
   state.totalScore = 0;
   state.results = [];
@@ -373,9 +413,10 @@ function lockGuess() {
   }
 
   // Populate Reveal Modal
+  const diffTag = item.difficulty ? ` · ${item.difficulty.toUpperCase()}` : "";
   $("reveal-eyebrow").textContent = state.isFriendChallenge
     ? `Friend Challenge · ${item.state}`
-    : `Round ${state.roundIdx + 1} of ${state.rounds.length} · ${item.state}`;
+    : `Round ${state.roundIdx + 1} of ${state.rounds.length} · ${item.state}${diffTag}`;
   $("reveal-title").textContent = `${item.title} · ${item.city}`;
   $("reveal-points").textContent = `+${pts.toLocaleString()} pts`;
   $("reveal-points").style.color = pts >= 4000 ? "var(--good)" : pts >= 2200 ? "var(--warn)" : "var(--bad)";
@@ -785,6 +826,14 @@ function wireUI() {
     refreshSpendStatus();
   });
 
+  const diffSelect = $("diff-select");
+  if (diffSelect) {
+    diffSelect.addEventListener("change", () => {
+      state.difficultyFilter = diffSelect.value;
+      startStandardGame();
+    });
+  }
+
   // Keyboard shortcuts
   window.addEventListener("keydown", (e) => {
     if (state.mode !== "play" || e.target.tagName === "INPUT") return;
@@ -805,6 +854,7 @@ async function boot() {
   wireStreetViewport();
   wireUI();
   setStudioCompare(38);
+  await loadExtendedDeck();
 
   // Check if opening a ?challenge=<id> link
   const params = new URLSearchParams(window.location.search);

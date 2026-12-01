@@ -1,0 +1,5802 @@
+[
+  {
+    "id": "maharash_mumbai_bandra_linking_rd",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "spot": "Bandra Linking Rd",
+    "lat": 19.0644,
+    "lng": 72.8358,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_mumbai_dadar_shivaji_park",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "spot": "Dadar Shivaji Park",
+    "lat": 19.0279,
+    "lng": 72.8384,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_mumbai_colaba_causeway",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "spot": "Colaba Causeway",
+    "lat": 18.9218,
+    "lng": 72.8321,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_mumbai_powai_hiranandani",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "spot": "Powai Hiranandani",
+    "lat": 19.1197,
+    "lng": 72.9051,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_mumbai_juhu_tara_rd",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "spot": "Juhu Tara Rd",
+    "lat": 19.0988,
+    "lng": 72.8264,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_mumbai_fort_flora_fountain",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "spot": "Fort Flora Fountain",
+    "lat": 18.9322,
+    "lng": 72.8315,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "delhi_new_delhi_chandni_chowk",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "spot": "Chandni Chowk",
+    "lat": 28.6562,
+    "lng": 77.2301,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "delhi_new_delhi_hauz_khas",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "spot": "Hauz Khas",
+    "lat": 28.5535,
+    "lng": 77.2066,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "delhi_new_delhi_karol_bagh_ajmal_khan_rd",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "spot": "Karol Bagh Ajmal Khan Rd",
+    "lat": 28.6512,
+    "lng": 77.1905,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "delhi_new_delhi_lajpat_nagar_market",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "spot": "Lajpat Nagar Market",
+    "lat": 28.5695,
+    "lng": 77.2435,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "delhi_new_delhi_khan_market",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "spot": "Khan Market",
+    "lat": 28.6001,
+    "lng": 77.227,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "delhi_new_delhi_saket_press_enclave",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "spot": "Saket Press Enclave",
+    "lat": 28.5245,
+    "lng": 77.2167,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "karnatak_bengaluru_mg_road",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "spot": "MG Road",
+    "lat": 12.9756,
+    "lng": 77.6066,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "karnatak_bengaluru_jayanagar_4th_block",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "spot": "Jayanagar 4th Block",
+    "lat": 12.9298,
+    "lng": 77.5838,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "karnatak_bengaluru_malleshwaram_8th_cross",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "spot": "Malleshwaram 8th Cross",
+    "lat": 13.0035,
+    "lng": 77.5694,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "karnatak_bengaluru_koramangala_80_feet_rd",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "spot": "Koramangala 80 Feet Rd",
+    "lat": 12.9352,
+    "lng": 77.6245,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "karnatak_bengaluru_church_street",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "spot": "Church Street",
+    "lat": 12.9752,
+    "lng": 77.6048,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "karnatak_bengaluru_basavanagudi_gandhi_bazaar",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "spot": "Basavanagudi Gandhi Bazaar",
+    "lat": 12.9456,
+    "lng": 77.5713,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "telangan_hyderabad_charminar_laad_bazaar",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "spot": "Charminar Laad Bazaar",
+    "lat": 17.3616,
+    "lng": 78.4747,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "telangan_hyderabad_banjara_hills_rd_12",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "spot": "Banjara Hills Rd 12",
+    "lat": 17.4126,
+    "lng": 78.4398,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "telangan_hyderabad_jubilee_hills_rd_36",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "spot": "Jubilee Hills Rd 36",
+    "lat": 17.4319,
+    "lng": 78.4071,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "telangan_hyderabad_secunderabad_mg_rd",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "spot": "Secunderabad MG Rd",
+    "lat": 17.4399,
+    "lng": 78.4983,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "telangan_hyderabad_hitec_city_cyber_towers",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "spot": "HITEC City Cyber Towers",
+    "lat": 17.4483,
+    "lng": 78.3915,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_chennai_t_nagar_pondy_bazaar",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "spot": "T. Nagar Pondy Bazaar",
+    "lat": 13.0405,
+    "lng": 80.2337,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_chennai_mylapore_kapaleeshwarar_tank",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "spot": "Mylapore Kapaleeshwarar Tank",
+    "lat": 13.0338,
+    "lng": 80.2699,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_chennai_besant_nagar_elliot_s_beach",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "spot": "Besant Nagar Elliot's Beach",
+    "lat": 13.0002,
+    "lng": 80.2719,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_chennai_anna_nagar_2nd_ave",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "spot": "Anna Nagar 2nd Ave",
+    "lat": 13.085,
+    "lng": 80.2101,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_chennai_george_town_sowcarpet",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "spot": "George Town Sowcarpet",
+    "lat": 13.0938,
+    "lng": 80.2785,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "west_ben_kolkata_park_street",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "spot": "Park Street",
+    "lat": 22.5535,
+    "lng": 88.3526,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "west_ben_kolkata_college_street_boi_para",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "spot": "College Street Boi Para",
+    "lat": 22.5736,
+    "lng": 88.3639,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "west_ben_kolkata_gariahat_crossing",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "spot": "Gariahat Crossing",
+    "lat": 22.5194,
+    "lng": 88.3654,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "west_ben_kolkata_shyambazar_5_point",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "spot": "Shyambazar 5-Point",
+    "lat": 22.6016,
+    "lng": 88.3736,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "west_ben_kolkata_salt_lake_city_centre",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "spot": "Salt Lake City Centre",
+    "lat": 22.5897,
+    "lng": 88.4083,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_pune_fc_road",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "spot": "FC Road",
+    "lat": 18.5221,
+    "lng": 73.8412,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_pune_laxmi_road",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "spot": "Laxmi Road",
+    "lat": 18.5147,
+    "lng": 73.8565,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_pune_koregaon_park_north_main_rd",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "spot": "Koregaon Park North Main Rd",
+    "lat": 18.5362,
+    "lng": 73.894,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_pune_jm_road",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "spot": "JM Road",
+    "lat": 18.5236,
+    "lng": 73.8478,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_pune_baner_high_street",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "spot": "Baner High Street",
+    "lat": 18.559,
+    "lng": 73.7868,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_ahmedabad_cg_road",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "spot": "CG Road",
+    "lat": 23.027,
+    "lng": 72.557,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_ahmedabad_manek_chowk",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "spot": "Manek Chowk",
+    "lat": 23.0235,
+    "lng": 72.5897,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_ahmedabad_sg_highway",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "spot": "SG Highway",
+    "lat": 23.047,
+    "lng": 72.512,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_ahmedabad_law_garden",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "spot": "Law Garden",
+    "lat": 23.0258,
+    "lng": 72.5612,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_jaipur_mi_road",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "spot": "MI Road",
+    "lat": 26.9154,
+    "lng": 75.8148,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_jaipur_johari_bazaar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "spot": "Johari Bazaar",
+    "lat": 26.9182,
+    "lng": 75.8266,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_jaipur_bapu_bazaar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "spot": "Bapu Bazaar",
+    "lat": 26.9177,
+    "lng": 75.8226,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_jaipur_c_scheme_ashok_marg",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "spot": "C-Scheme Ashok Marg",
+    "lat": 26.9102,
+    "lng": 75.803,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "kerala_kochi_fort_kochi_princess_st",
+    "city": "Kochi",
+    "state": "Kerala",
+    "spot": "Fort Kochi Princess St",
+    "lat": 9.9658,
+    "lng": 76.2421,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "kerala_kochi_mg_road_ernakulam",
+    "city": "Kochi",
+    "state": "Kerala",
+    "spot": "MG Road Ernakulam",
+    "lat": 9.9746,
+    "lng": 76.2836,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "kerala_kochi_mattancherry_jew_town",
+    "city": "Kochi",
+    "state": "Kerala",
+    "spot": "Mattancherry Jew Town",
+    "lat": 9.9579,
+    "lng": 76.2594,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "chandiga_chandigarh_sector_17_plaza",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "spot": "Sector 17 Plaza",
+    "lat": 30.7415,
+    "lng": 76.7828,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "chandiga_chandigarh_sector_22_market",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "spot": "Sector 22 Market",
+    "lat": 30.731,
+    "lng": 76.7717,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "chandiga_chandigarh_sukhna_lake_rd",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "spot": "Sukhna Lake Rd",
+    "lat": 30.7421,
+    "lng": 76.8188,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_surat_ring_road_textile_market",
+    "city": "Surat",
+    "state": "Gujarat",
+    "spot": "Ring Road Textile Market",
+    "lat": 21.186,
+    "lng": 72.838,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_surat_dumas_road_piplod",
+    "city": "Surat",
+    "state": "Gujarat",
+    "spot": "Dumas Road Piplod",
+    "lat": 21.1586,
+    "lng": 72.7715,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "madhya_p_indore_rajwada_chowk",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "spot": "Rajwada Chowk",
+    "lat": 22.7185,
+    "lng": 75.8557,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "madhya_p_indore_vijay_nagar_ab_rd",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "spot": "Vijay Nagar AB Rd",
+    "lat": 22.7533,
+    "lng": 75.8937,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "madhya_p_bhopal_new_market_tt_nagar",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "spot": "New Market TT Nagar",
+    "lat": 23.2356,
+    "lng": 77.4018,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "madhya_p_bhopal_vip_road_upper_lake",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "spot": "VIP Road Upper Lake",
+    "lat": 23.261,
+    "lng": 77.3865,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andhra_p_visakhapatnam_rk_beach_road",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "spot": "RK Beach Road",
+    "lat": 17.7143,
+    "lng": 83.3236,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andhra_p_visakhapatnam_jagadamba_junction",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "spot": "Jagadamba Junction",
+    "lat": 17.7126,
+    "lng": 83.3025,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_nagpur_sitabuldi_main_rd",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "spot": "Sitabuldi Main Rd",
+    "lat": 21.1438,
+    "lng": 79.0821,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_nagpur_dharampeth_west_high_court_rd",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "spot": "Dharampeth West High Court Rd",
+    "lat": 21.1411,
+    "lng": 79.0604,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_coimbatore_rs_puram_db_road",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "spot": "RS Puram DB Road",
+    "lat": 11.0085,
+    "lng": 76.9522,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_coimbatore_race_course_road",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "spot": "Race Course Road",
+    "lat": 11.0018,
+    "lng": 76.9765,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "kerala_thiruvananthapuram_mg_road_statue_junction",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "spot": "MG Road Statue Junction",
+    "lat": 8.4995,
+    "lng": 76.9482,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "kerala_thiruvananthapuram_kowdiar_avenue",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "spot": "Kowdiar Avenue",
+    "lat": 8.5236,
+    "lng": 76.9609,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "bihar_patna_fraser_road_dakbunglow",
+    "city": "Patna",
+    "state": "Bihar",
+    "spot": "Fraser Road Dakbunglow",
+    "lat": 25.6093,
+    "lng": 85.1376,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "bihar_patna_boring_road_crossing",
+    "city": "Patna",
+    "state": "Bihar",
+    "spot": "Boring Road Crossing",
+    "lat": 25.6164,
+    "lng": 85.118,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_vadodara_alkapuri_rc_dutt_rd",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "spot": "Alkapuri RC Dutt Rd",
+    "lat": 22.3094,
+    "lng": 73.1725,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_vadodara_mandvi_gate",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "spot": "Mandvi Gate",
+    "lat": 22.3007,
+    "lng": 73.2108,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_mumbai_mumbai_central",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "spot": "Mumbai Central",
+    "lat": 19.076,
+    "lng": 72.878,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "nct_of_d_delhi_delhi_central",
+    "city": "Delhi",
+    "state": "NCT of Delhi",
+    "spot": "Delhi Central",
+    "lat": 28.614,
+    "lng": 77.209,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "west_ben_kolkata_kolkata_central",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "spot": "Kolkata Central",
+    "lat": 22.573,
+    "lng": 88.364,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_chennai_chennai_central",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "spot": "Chennai Central",
+    "lat": 13.083,
+    "lng": 80.271,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "karnatak_bengaluru_bengaluru_central",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "spot": "Bengaluru Central",
+    "lat": 12.972,
+    "lng": 77.595,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "telangan_hyderabad_hyderabad_central",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "spot": "Hyderabad Central",
+    "lat": 17.385,
+    "lng": 78.487,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_ahmedabad_ahmedabad_central",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "spot": "Ahmedabad Central",
+    "lat": 23.023,
+    "lng": 72.571,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_pune_pune_central",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "spot": "Pune Central",
+    "lat": 18.52,
+    "lng": 73.857,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_surat_surat_central",
+    "city": "Surat",
+    "state": "Gujarat",
+    "spot": "Surat Central",
+    "lat": 21.17,
+    "lng": 72.831,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_jaipur_jaipur_central",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "spot": "Jaipur Central",
+    "lat": 26.912,
+    "lng": 75.787,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "uttar_pr_kanpur_kanpur_central",
+    "city": "Kanpur",
+    "state": "Uttar Pradesh",
+    "spot": "Kanpur Central",
+    "lat": 26.449,
+    "lng": 80.331,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "uttar_pr_lucknow_lucknow_central",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "spot": "Lucknow Central",
+    "lat": 26.847,
+    "lng": 80.947,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_nagpur_nagpur_central",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "spot": "Nagpur Central",
+    "lat": 21.146,
+    "lng": 79.088,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "madhya_p_indore_indore_central",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "spot": "Indore Central",
+    "lat": 22.72,
+    "lng": 75.858,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_coimbatore_coimbatore_central",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "spot": "Coimbatore Central",
+    "lat": 11.017,
+    "lng": 76.956,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "kerala_kochi_kochi_central",
+    "city": "Kochi",
+    "state": "Kerala",
+    "spot": "Kochi Central",
+    "lat": 9.931,
+    "lng": 76.267,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "bihar_patna_patna_central",
+    "city": "Patna",
+    "state": "Bihar",
+    "spot": "Patna Central",
+    "lat": 25.594,
+    "lng": 85.138,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "madhya_p_bhopal_bhopal_central",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "spot": "Bhopal Central",
+    "lat": 23.26,
+    "lng": 77.413,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_vadodara_vadodara_central",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "spot": "Vadodara Central",
+    "lat": 22.307,
+    "lng": 73.181,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "uttar_pr_agra_agra_bazaar_rd",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "spot": "Agra Bazaar Rd",
+    "lat": 27.177,
+    "lng": 78.008,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andhra_p_visakhapatnam_visakhapatnam_central",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "spot": "Visakhapatnam Central",
+    "lat": 17.687,
+    "lng": 83.218,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "kerala_thiruvananthapuram_thiruvananthapuram_central",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "spot": "Thiruvananthapuram Central",
+    "lat": 8.524,
+    "lng": 76.937,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "punjab_ludhiana_ludhiana_bazaar_rd",
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "spot": "Ludhiana Bazaar Rd",
+    "lat": 30.901,
+    "lng": 75.857,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_nashik_nashik_bazaar_rd",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "spot": "Nashik Bazaar Rd",
+    "lat": 19.997,
+    "lng": 73.79,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_varanasi_varanasi_bazaar_rd",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "spot": "Varanasi Bazaar Rd",
+    "lat": 25.318,
+    "lng": 82.974,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_rajkot_rajkot_bazaar_rd",
+    "city": "Rajkot",
+    "state": "Gujarat",
+    "spot": "Rajkot Bazaar Rd",
+    "lat": 22.304,
+    "lng": 70.802,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_jamshedpur_jamshedpur_bazaar_rd",
+    "city": "Jamshedpur",
+    "state": "Jharkhand",
+    "spot": "Jamshedpur Bazaar Rd",
+    "lat": 22.805,
+    "lng": 86.203,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_ka_srinagar_srinagar_bazaar_rd",
+    "city": "Srinagar",
+    "state": "Jammu & Kashmir",
+    "spot": "Srinagar Bazaar Rd",
+    "lat": 34.084,
+    "lng": 74.797,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_prayagraj_prayagraj_bazaar_rd",
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "spot": "Prayagraj Bazaar Rd",
+    "lat": 25.435,
+    "lng": 81.846,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_dhanbad_dhanbad_bazaar_rd",
+    "city": "Dhanbad",
+    "state": "Jharkhand",
+    "spot": "Dhanbad Bazaar Rd",
+    "lat": 23.795,
+    "lng": 86.43,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_amritsar_amritsar_bazaar_rd",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "spot": "Amritsar Bazaar Rd",
+    "lat": 31.634,
+    "lng": 74.872,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_jodhpur_jodhpur_bazaar_rd",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "spot": "Jodhpur Bazaar Rd",
+    "lat": 26.238,
+    "lng": 73.024,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_ranchi_ranchi_bazaar_rd",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "spot": "Ranchi Bazaar Rd",
+    "lat": 23.344,
+    "lng": 85.31,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_raipur_raipur_bazaar_rd",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "spot": "Raipur Bazaar Rd",
+    "lat": 21.251,
+    "lng": 81.63,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_kota_kota_bazaar_rd",
+    "city": "Kota",
+    "state": "Rajasthan",
+    "spot": "Kota Bazaar Rd",
+    "lat": 25.213,
+    "lng": 75.865,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chandiga_chandigarh_chandigarh_central",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "spot": "Chandigarh Central",
+    "lat": 30.733,
+    "lng": 76.779,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "assam_guwahati_guwahati_bazaar_rd",
+    "city": "Guwahati",
+    "state": "Assam",
+    "spot": "Guwahati Bazaar Rd",
+    "lat": 26.144,
+    "lng": 91.736,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_tiruppur_tiruppur_bazaar_rd",
+    "city": "Tiruppur",
+    "state": "Tamil Nadu",
+    "spot": "Tiruppur Bazaar Rd",
+    "lat": 11.108,
+    "lng": 77.341,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "puducher_puducherry_puducherry_bazaar_rd",
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "spot": "Puducherry Bazaar Rd",
+    "lat": 11.934,
+    "lng": 79.83,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "odisha_bhubaneswar_bhubaneswar_bazaar_rd",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "spot": "Bhubaneswar Bazaar Rd",
+    "lat": 20.296,
+    "lng": 85.825,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_gurugram_gurugram_bazaar_rd",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "spot": "Gurugram Bazaar Rd",
+    "lat": 28.459,
+    "lng": 77.027,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_madurai_madurai_bazaar_rd",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "spot": "Madurai Bazaar Rd",
+    "lat": 9.925,
+    "lng": 78.12,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_jamnagar_jamnagar_bazaar_rd",
+    "city": "Jamnagar",
+    "state": "Gujarat",
+    "spot": "Jamnagar Bazaar Rd",
+    "lat": 22.47,
+    "lng": 70.058,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_mundra_mundra_bazaar_rd",
+    "city": "Mundra",
+    "state": "Gujarat",
+    "spot": "Mundra Bazaar Rd",
+    "lat": 22.839,
+    "lng": 69.721,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "odisha_paradip_paradip_bazaar_rd",
+    "city": "Paradip",
+    "state": "Odisha",
+    "spot": "Paradip Bazaar Rd",
+    "lat": 20.316,
+    "lng": 86.611,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_kharagpur_kharagpur_bazaar_rd",
+    "city": "Kharagpur",
+    "state": "West Bengal",
+    "spot": "Kharagpur Bazaar Rd",
+    "lat": 22.346,
+    "lng": 87.232,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_roorkee_roorkee_bazaar_rd",
+    "city": "Roorkee",
+    "state": "Uttarakhand",
+    "spot": "Roorkee Bazaar Rd",
+    "lat": 29.854,
+    "lng": 77.888,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andhra_p_sriharikota_sriharikota_bazaar_rd",
+    "city": "Sriharikota",
+    "state": "Andhra Pradesh",
+    "spot": "Sriharikota Bazaar Rd",
+    "lat": 13.72,
+    "lng": 80.23,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_dehradun_dehradun_bazaar_rd",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "spot": "Dehradun Bazaar Rd",
+    "lat": 30.317,
+    "lng": 78.032,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_shimla_shimla_bazaar_rd",
+    "city": "Shimla",
+    "state": "Himachal Pradesh",
+    "spot": "Shimla Bazaar Rd",
+    "lat": 31.105,
+    "lng": 77.173,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_ka_udhampur_udhampur_bazaar_rd",
+    "city": "Udhampur",
+    "state": "Jammu & Kashmir",
+    "spot": "Udhampur Bazaar Rd",
+    "lat": 32.916,
+    "lng": 75.142,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_ka_jammu_jammu_bazaar_rd",
+    "city": "Jammu",
+    "state": "Jammu & Kashmir",
+    "spot": "Jammu Bazaar Rd",
+    "lat": 32.727,
+    "lng": 74.857,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_ka_leh_leh_bazaar_rd",
+    "city": "Leh",
+    "state": "Jammu & Kashmir",
+    "spot": "Leh Bazaar Rd",
+    "lat": 34.152,
+    "lng": 77.577,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "sikkim_gangtok_gangtok_bazaar_rd",
+    "city": "Gangtok",
+    "state": "Sikkim",
+    "spot": "Gangtok Bazaar Rd",
+    "lat": 27.339,
+    "lng": 88.607,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "meghalay_shillong_shillong_bazaar_rd",
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "spot": "Shillong Bazaar Rd",
+    "lat": 25.578,
+    "lng": 91.893,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "manipur_imphal_imphal_bazaar_rd",
+    "city": "Imphal",
+    "state": "Manipur",
+    "spot": "Imphal Bazaar Rd",
+    "lat": 24.817,
+    "lng": 93.937,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "mizoram_aizawl_aizawl_bazaar_rd",
+    "city": "Aizawl",
+    "state": "Mizoram",
+    "spot": "Aizawl Bazaar Rd",
+    "lat": 23.727,
+    "lng": 92.718,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "nagaland_kohima_kohima_bazaar_rd",
+    "city": "Kohima",
+    "state": "Nagaland",
+    "spot": "Kohima Bazaar Rd",
+    "lat": 25.674,
+    "lng": 94.11,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tripura_agartala_agartala_bazaar_rd",
+    "city": "Agartala",
+    "state": "Tripura",
+    "spot": "Agartala Bazaar Rd",
+    "lat": 23.831,
+    "lng": 91.287,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "arunanch_itanagar_itanagar_bazaar_rd",
+    "city": "Itanagar",
+    "state": "Arunanchal Pradesh",
+    "spot": "Itanagar Bazaar Rd",
+    "lat": 27.084,
+    "lng": 93.605,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "goa_panaji_panaji_bazaar_rd",
+    "city": "Panaji",
+    "state": "Goa",
+    "spot": "Panaji Bazaar Rd",
+    "lat": 15.49,
+    "lng": 73.828,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andaman__port_blair_port_blair_bazaar_rd",
+    "city": "Port Blair",
+    "state": "Andaman & Nicobar Island",
+    "spot": "Port Blair Bazaar Rd",
+    "lat": 11.623,
+    "lng": 92.726,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "lakshadw_kavaratti_kavaratti_bazaar_rd",
+    "city": "Kavaratti",
+    "state": "Lakshadweep",
+    "spot": "Kavaratti Bazaar Rd",
+    "lat": 10.566,
+    "lng": 72.642,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_mysuru_mysuru_bazaar_rd",
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "spot": "Mysuru Bazaar Rd",
+    "lat": 12.296,
+    "lng": 76.639,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_mangaluru_mangaluru_bazaar_rd",
+    "city": "Mangaluru",
+    "state": "Karnataka",
+    "spot": "Mangaluru Bazaar Rd",
+    "lat": 12.914,
+    "lng": 74.856,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andhra_p_vijayawada_vijayawada_bazaar_rd",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "spot": "Vijayawada Bazaar Rd",
+    "lat": 16.506,
+    "lng": 80.648,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_bhilai_bhilai_bazaar_rd",
+    "city": "Bhilai",
+    "state": "Chhattisgarh",
+    "spot": "Bhilai Bazaar Rd",
+    "lat": 21.209,
+    "lng": 81.429,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "odisha_rourkela_rourkela_bazaar_rd",
+    "city": "Rourkela",
+    "state": "Odisha",
+    "spot": "Rourkela Bazaar Rd",
+    "lat": 22.26,
+    "lng": 84.854,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_tuticorin_tuticorin_bazaar_rd",
+    "city": "Tuticorin",
+    "state": "Tamil Nadu",
+    "spot": "Tuticorin Bazaar Rd",
+    "lat": 8.764,
+    "lng": 78.134,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_kandla_kandla_bazaar_rd",
+    "city": "Kandla",
+    "state": "Gujarat",
+    "spot": "Kandla Bazaar Rd",
+    "lat": 23.033,
+    "lng": 70.217,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_haridwar_haridwar_bazaar_rd",
+    "city": "Haridwar",
+    "state": "Uttarakhand",
+    "spot": "Haridwar Bazaar Rd",
+    "lat": 29.946,
+    "lng": 78.164,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "bihar_bodh_gaya_bodh_gaya_bazaar_rd",
+    "city": "Bodh Gaya",
+    "state": "Bihar",
+    "spot": "Bodh Gaya Bazaar Rd",
+    "lat": 24.695,
+    "lng": 84.991,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_ujjain_ujjain_bazaar_rd",
+    "city": "Ujjain",
+    "state": "Madhya Pradesh",
+    "spot": "Ujjain Bazaar Rd",
+    "lat": 23.179,
+    "lng": 75.785,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andhra_p_tirupati_tirupati_bazaar_rd",
+    "city": "Tirupati",
+    "state": "Andhra Pradesh",
+    "spot": "Tirupati Bazaar Rd",
+    "lat": 13.629,
+    "lng": 79.419,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_noida_noida_bazaar_rd",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "spot": "Noida Bazaar Rd",
+    "lat": 28.535,
+    "lng": 77.391,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_hosur_hosur_bazaar_rd",
+    "city": "Hosur",
+    "state": "Tamil Nadu",
+    "spot": "Hosur Bazaar Rd",
+    "lat": 12.74,
+    "lng": 77.825,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_lucknow_hazratganj",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "spot": "Hazratganj",
+    "lat": 26.8489,
+    "lng": 80.9462,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_lucknow_aminabad_bazaar",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "spot": "Aminabad Bazaar",
+    "lat": 26.8473,
+    "lng": 80.9277,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_lucknow_gomti_nagar_patrakarpuram",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "spot": "Gomti Nagar Patrakarpuram",
+    "lat": 26.8549,
+    "lng": 80.9963,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_kolhapur_mahadwar_road",
+    "city": "Kolhapur",
+    "state": "Maharashtra",
+    "spot": "Mahadwar Road",
+    "lat": 16.6956,
+    "lng": 74.2233,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_kolhapur_rajarampuri_main_rd",
+    "city": "Kolhapur",
+    "state": "Maharashtra",
+    "spot": "Rajarampuri Main Rd",
+    "lat": 16.6994,
+    "lng": 74.2442,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_kolhapur_rankala_lakefront",
+    "city": "Kolhapur",
+    "state": "Maharashtra",
+    "spot": "Rankala Lakefront",
+    "lat": 16.6908,
+    "lng": 74.2116,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "maharash_nashik_college_road",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "spot": "College Road",
+    "lat": 20.0059,
+    "lng": 73.7606,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_madurai_west_masi_street",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "spot": "West Masi Street",
+    "lat": 9.9195,
+    "lng": 78.116,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_mysuru_devaraja_urs_road",
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "spot": "Devaraja Urs Road",
+    "lat": 12.3072,
+    "lng": 76.6485,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "kerala_kozhikode_sm_street_mittai_theruvu",
+    "city": "Kozhikode",
+    "state": "Kerala",
+    "spot": "SM Street (Mittai Theruvu)",
+    "lat": 11.2504,
+    "lng": 75.7804,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_jodhpur_clock_tower_ghanta_ghar",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "spot": "Clock Tower Ghanta Ghar",
+    "lat": 26.2953,
+    "lng": 73.0243,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_udaipur_hathi_pol_bazaar",
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "spot": "Hathi Pol Bazaar",
+    "lat": 24.5854,
+    "lng": 73.6865,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_amritsar_hall_bazaar",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "spot": "Hall Bazaar",
+    "lat": 31.6285,
+    "lng": 74.8765,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_shimla_cart_road_circular",
+    "city": "Shimla",
+    "state": "Himachal Pradesh",
+    "spot": "Cart Road Circular",
+    "lat": 31.1048,
+    "lng": 77.1734,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttarakh_dehradun_rajpur_road",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "spot": "Rajpur Road",
+    "lat": 30.3398,
+    "lng": 78.0558,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_rishikesh_tapovan_badrinath_rd",
+    "city": "Rishikesh",
+    "state": "Uttarakhand",
+    "spot": "Tapovan Badrinath Rd",
+    "lat": 30.1282,
+    "lng": 78.323,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "odisha_bhubaneswar_janpath_master_canteen",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "spot": "Janpath Master Canteen",
+    "lat": 20.2689,
+    "lng": 85.8432,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "odisha_cuttack_buxi_bazaar",
+    "city": "Cuttack",
+    "state": "Odisha",
+    "spot": "Buxi Bazaar",
+    "lat": 20.4686,
+    "lng": 85.8793,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_ranchi_main_road_albert_ekka_chowk",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "spot": "Main Road Albert Ekka Chowk",
+    "lat": 23.37,
+    "lng": 85.325,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_raipur_jaistambh_chowk",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "spot": "Jaistambh Chowk",
+    "lat": 21.2465,
+    "lng": 81.6337,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_siliguri_hill_cart_road",
+    "city": "Siliguri",
+    "state": "West Bengal",
+    "spot": "Hill Cart Road",
+    "lat": 26.7161,
+    "lng": 88.4278,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_darjeeling_chowrasta_nehru_rd",
+    "city": "Darjeeling",
+    "state": "West Bengal",
+    "spot": "Chowrasta Nehru Rd",
+    "lat": 27.041,
+    "lng": 88.2663,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "goa_panaji_fontainhas_18th_june_rd",
+    "city": "Panaji",
+    "state": "Goa",
+    "spot": "Fontainhas 18th June Rd",
+    "lat": 15.4968,
+    "lng": 73.8278,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "puducher_puducherry_rue_suffren_white_town",
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "spot": "Rue Suffren White Town",
+    "lat": 11.931,
+    "lng": 79.8346,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "meghalay_shillong_police_bazar_gs_rd",
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "spot": "Police Bazar GS Rd",
+    "lat": 25.576,
+    "lng": 91.8825,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "meghalay_shillong_laitumkhrah_main_rd",
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "spot": "Laitumkhrah Main Rd",
+    "lat": 25.5702,
+    "lng": 91.8986,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "meghalay_cherrapunji_sohra_market_rd",
+    "city": "Cherrapunji",
+    "state": "Meghalaya",
+    "spot": "Sohra Market Rd",
+    "lat": 25.2702,
+    "lng": 91.7323,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_aizawl_zarkawt_main_st",
+    "city": "Aizawl",
+    "state": "Mizoram",
+    "spot": "Zarkawt Main St",
+    "lat": 23.7367,
+    "lng": 92.7173,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_aizawl_bara_bazar_dawrpui",
+    "city": "Aizawl",
+    "state": "Mizoram",
+    "spot": "Bara Bazar Dawrpui",
+    "lat": 23.7294,
+    "lng": 92.7186,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_imphal_paona_bazaar",
+    "city": "Imphal",
+    "state": "Manipur",
+    "spot": "Paona Bazaar",
+    "lat": 24.8074,
+    "lng": 93.9384,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_kohima_boc_junction_nh_2",
+    "city": "Kohima",
+    "state": "Nagaland",
+    "spot": "BOC Junction NH-2",
+    "lat": 25.6586,
+    "lng": 94.1053,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_dimapur_gs_road_clock_tower",
+    "city": "Dimapur",
+    "state": "Nagaland",
+    "spot": "GS Road Clock Tower",
+    "lat": 25.9063,
+    "lng": 93.7276,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_itanagar_ganga_market_nh_415",
+    "city": "Itanagar",
+    "state": "Arunachal Pradesh",
+    "spot": "Ganga Market NH-415",
+    "lat": 27.0844,
+    "lng": 93.6053,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_ziro_hapoli_town_rd",
+    "city": "Ziro",
+    "state": "Arunachal Pradesh",
+    "spot": "Hapoli Town Rd",
+    "lat": 27.5449,
+    "lng": 93.8197,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_tawang_old_market_rd",
+    "city": "Tawang",
+    "state": "Arunachal Pradesh",
+    "spot": "Old Market Rd",
+    "lat": 27.5861,
+    "lng": 91.8594,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "sikkim_gangtok_mg_marg_approach",
+    "city": "Gangtok",
+    "state": "Sikkim",
+    "spot": "MG Marg Approach",
+    "lat": 27.3292,
+    "lng": 88.6122,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "sikkim_namchi_central_park_rd",
+    "city": "Namchi",
+    "state": "Sikkim",
+    "spot": "Central Park Rd",
+    "lat": 27.1669,
+    "lng": 88.3638,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "tripura_agartala_ujjayanta_palace_rd",
+    "city": "Agartala",
+    "state": "Tripura",
+    "spot": "Ujjayanta Palace Rd",
+    "lat": 23.8364,
+    "lng": 91.2825,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_guwahati_gs_road_dispur",
+    "city": "Guwahati",
+    "state": "Assam",
+    "spot": "GS Road Dispur",
+    "lat": 26.1542,
+    "lng": 91.7716,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "assam_guwahati_fancy_bazaar",
+    "city": "Guwahati",
+    "state": "Assam",
+    "spot": "Fancy Bazaar",
+    "lat": 26.1835,
+    "lng": 91.7418,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "assam_dibrugarh_hs_road_mancotta",
+    "city": "Dibrugarh",
+    "state": "Assam",
+    "spot": "HS Road Mancotta",
+    "lat": 27.4728,
+    "lng": 94.912,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_jorhat_at_road_gar_ali",
+    "city": "Jorhat",
+    "state": "Assam",
+    "spot": "AT Road Gar Ali",
+    "lat": 26.7509,
+    "lng": 94.2037,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_silchar_central_road_club_rd",
+    "city": "Silchar",
+    "state": "Assam",
+    "spot": "Central Road Club Rd",
+    "lat": 24.8273,
+    "lng": 92.7979,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_tezpur_main_road_mahabhairab",
+    "city": "Tezpur",
+    "state": "Assam",
+    "spot": "Main Road Mahabhairab",
+    "lat": 26.6338,
+    "lng": 92.7926,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "ladakh_leh_fort_road_main_bazaar",
+    "city": "Leh",
+    "state": "Ladakh",
+    "spot": "Fort Road Main Bazaar",
+    "lat": 34.1642,
+    "lng": 77.5848,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "jammu_an_srinagar_residency_road_lal_chowk",
+    "city": "Srinagar",
+    "state": "Jammu And Kashmir",
+    "spot": "Residency Road Lal Chowk",
+    "lat": 34.0719,
+    "lng": 74.8124,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "andaman__port_blair_aberdeen_bazaar",
+    "city": "Port Blair",
+    "state": "Andaman and Nicobar Islands",
+    "spot": "Aberdeen Bazaar",
+    "lat": 11.6683,
+    "lng": 92.7378,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "sikkim_north_district_north_district_hill_town_rd",
+    "city": "North  District",
+    "state": "Sikkim",
+    "spot": "North  District Hill / Town Rd",
+    "lat": 27.755,
+    "lng": 88.524,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "sikkim_west_district_west_district_hill_town_rd",
+    "city": "West District",
+    "state": "Sikkim",
+    "spot": "West District Hill / Town Rd",
+    "lat": 27.364,
+    "lng": 88.189,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "sikkim_south_district_south_district_hill_town_rd",
+    "city": "South District",
+    "state": "Sikkim",
+    "spot": "South District Hill / Town Rd",
+    "lat": 27.304,
+    "lng": 88.383,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "sikkim_east_district_east_district_hill_town_rd",
+    "city": "East District",
+    "state": "Sikkim",
+    "spot": "East District Hill / Town Rd",
+    "lat": 27.28,
+    "lng": 88.678,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_tawang_tawang_hill_town_rd",
+    "city": "Tawang",
+    "state": "Arunachal Pradesh",
+    "spot": "Tawang Hill / Town Rd",
+    "lat": 27.659,
+    "lng": 91.945,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_west_kameng_west_kameng_hill_town_rd",
+    "city": "West Kameng",
+    "state": "Arunachal Pradesh",
+    "spot": "West Kameng Hill / Town Rd",
+    "lat": 27.334,
+    "lng": 92.437,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_east_kameng_east_kameng_hill_town_rd",
+    "city": "East Kameng",
+    "state": "Arunachal Pradesh",
+    "spot": "East Kameng Hill / Town Rd",
+    "lat": 27.445,
+    "lng": 93.066,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_papum_pare_papum_pare_hill_town_rd",
+    "city": "Papum Pare",
+    "state": "Arunachal Pradesh",
+    "spot": "Papum Pare Hill / Town Rd",
+    "lat": 27.304,
+    "lng": 93.636,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_upper_subansiri_upper_subansiri_hill_town_rd",
+    "city": "Upper Subansiri",
+    "state": "Arunachal Pradesh",
+    "spot": "Upper Subansiri Hill / Town Rd",
+    "lat": 28.232,
+    "lng": 94.108,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_west_siang_west_siang_hill_town_rd",
+    "city": "West Siang",
+    "state": "Arunachal Pradesh",
+    "spot": "West Siang Hill / Town Rd",
+    "lat": 28.297,
+    "lng": 94.65,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_east_siang_east_siang_hill_town_rd",
+    "city": "East Siang",
+    "state": "Arunachal Pradesh",
+    "spot": "East Siang Hill / Town Rd",
+    "lat": 28.155,
+    "lng": 95.401,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_upper_siang_upper_siang_hill_town_rd",
+    "city": "Upper Siang",
+    "state": "Arunachal Pradesh",
+    "spot": "Upper Siang Hill / Town Rd",
+    "lat": 28.747,
+    "lng": 95.028,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_changlang_changlang_hill_town_rd",
+    "city": "Changlang",
+    "state": "Arunachal Pradesh",
+    "spot": "Changlang Hill / Town Rd",
+    "lat": 27.269,
+    "lng": 96.062,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_tirap_tirap_hill_town_rd",
+    "city": "Tirap",
+    "state": "Arunachal Pradesh",
+    "spot": "Tirap Hill / Town Rd",
+    "lat": 26.958,
+    "lng": 95.448,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_lower_subansiri_lower_subansiri_hill_town_rd",
+    "city": "Lower Subansiri",
+    "state": "Arunachal Pradesh",
+    "spot": "Lower Subansiri Hill / Town Rd",
+    "lat": 27.645,
+    "lng": 93.959,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_kurung_kumey_kurung_kumey_hill_town_rd",
+    "city": "Kurung Kumey",
+    "state": "Arunachal Pradesh",
+    "spot": "Kurung Kumey Hill / Town Rd",
+    "lat": 27.991,
+    "lng": 93.342,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_dibang_valley_dibang_valley_hill_town_rd",
+    "city": "Dibang Valley",
+    "state": "Arunachal Pradesh",
+    "spot": "Dibang Valley Hill / Town Rd",
+    "lat": 28.968,
+    "lng": 95.723,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_lower_dibang_valley_lower_dibang_valley_hill_town_rd",
+    "city": "Lower Dibang Valley",
+    "state": "Arunachal Pradesh",
+    "spot": "Lower Dibang Valley Hill / Town Rd",
+    "lat": 28.339,
+    "lng": 95.83,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_lohit_lohit_hill_town_rd",
+    "city": "Lohit",
+    "state": "Arunachal Pradesh",
+    "spot": "Lohit Hill / Town Rd",
+    "lat": 27.96,
+    "lng": 96.188,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "arunacha_anjaw_anjaw_hill_town_rd",
+    "city": "Anjaw",
+    "state": "Arunachal Pradesh",
+    "spot": "Anjaw Hill / Town Rd",
+    "lat": 28.037,
+    "lng": 96.846,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_mon_mon_hill_town_rd",
+    "city": "Mon",
+    "state": "Nagaland",
+    "spot": "Mon Hill / Town Rd",
+    "lat": 26.738,
+    "lng": 95.021,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_mokokchung_mokokchung_hill_town_rd",
+    "city": "Mokokchung",
+    "state": "Nagaland",
+    "spot": "Mokokchung Hill / Town Rd",
+    "lat": 26.477,
+    "lng": 94.51,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_zunheboto_zunheboto_hill_town_rd",
+    "city": "Zunheboto",
+    "state": "Nagaland",
+    "spot": "Zunheboto Hill / Town Rd",
+    "lat": 26.023,
+    "lng": 94.519,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_wokha_wokha_hill_town_rd",
+    "city": "Wokha",
+    "state": "Nagaland",
+    "spot": "Wokha Hill / Town Rd",
+    "lat": 26.24,
+    "lng": 94.193,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_dimapur_dimapur_hill_town_rd",
+    "city": "Dimapur",
+    "state": "Nagaland",
+    "spot": "Dimapur Hill / Town Rd",
+    "lat": 25.804,
+    "lng": 93.81,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_phek_phek_hill_town_rd",
+    "city": "Phek",
+    "state": "Nagaland",
+    "spot": "Phek Hill / Town Rd",
+    "lat": 25.687,
+    "lng": 94.394,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_tuensang_tuensang_hill_town_rd",
+    "city": "Tuensang",
+    "state": "Nagaland",
+    "spot": "Tuensang Hill / Town Rd",
+    "lat": 26.179,
+    "lng": 94.912,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_longleng_longleng_hill_town_rd",
+    "city": "Longleng",
+    "state": "Nagaland",
+    "spot": "Longleng Hill / Town Rd",
+    "lat": 26.586,
+    "lng": 94.812,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_kiphire_kiphire_hill_town_rd",
+    "city": "Kiphire",
+    "state": "Nagaland",
+    "spot": "Kiphire Hill / Town Rd",
+    "lat": 25.811,
+    "lng": 94.849,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_kohima_kohima_hill_town_rd",
+    "city": "Kohima",
+    "state": "Nagaland",
+    "spot": "Kohima Hill / Town Rd",
+    "lat": 25.772,
+    "lng": 94.124,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "nagaland_peren_peren_hill_town_rd",
+    "city": "Peren",
+    "state": "Nagaland",
+    "spot": "Peren Hill / Town Rd",
+    "lat": 25.448,
+    "lng": 93.619,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_senapati_senapati_hill_town_rd",
+    "city": "Senapati",
+    "state": "Manipur",
+    "spot": "Senapati Hill / Town Rd",
+    "lat": 25.103,
+    "lng": 93.965,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_tamenglong_tamenglong_hill_town_rd",
+    "city": "Tamenglong",
+    "state": "Manipur",
+    "spot": "Tamenglong Hill / Town Rd",
+    "lat": 24.976,
+    "lng": 93.527,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_churachandpur_churachandpur_hill_town_rd",
+    "city": "Churachandpur",
+    "state": "Manipur",
+    "spot": "Churachandpur Hill / Town Rd",
+    "lat": 24.274,
+    "lng": 93.442,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_bishnupur_bishnupur_hill_town_rd",
+    "city": "Bishnupur",
+    "state": "Manipur",
+    "spot": "Bishnupur Hill / Town Rd",
+    "lat": 24.512,
+    "lng": 93.805,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_thoubal_thoubal_hill_town_rd",
+    "city": "Thoubal",
+    "state": "Manipur",
+    "spot": "Thoubal Hill / Town Rd",
+    "lat": 24.478,
+    "lng": 93.924,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_imphal_west_imphal_west_hill_town_rd",
+    "city": "Imphal West",
+    "state": "Manipur",
+    "spot": "Imphal West Hill / Town Rd",
+    "lat": 24.704,
+    "lng": 93.139,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_imphal_east_imphal_east_hill_town_rd",
+    "city": "Imphal East",
+    "state": "Manipur",
+    "spot": "Imphal East Hill / Town Rd",
+    "lat": 24.812,
+    "lng": 93.939,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_ukhrul_ukhrul_hill_town_rd",
+    "city": "Ukhrul",
+    "state": "Manipur",
+    "spot": "Ukhrul Hill / Town Rd",
+    "lat": 25.088,
+    "lng": 94.435,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "manipur_chandel_chandel_hill_town_rd",
+    "city": "Chandel",
+    "state": "Manipur",
+    "spot": "Chandel Hill / Town Rd",
+    "lat": 24.237,
+    "lng": 94.092,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_mamit_mamit_hill_town_rd",
+    "city": "Mamit",
+    "state": "Mizoram",
+    "spot": "Mamit Hill / Town Rd",
+    "lat": 23.757,
+    "lng": 92.452,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_kolasib_kolasib_hill_town_rd",
+    "city": "Kolasib",
+    "state": "Mizoram",
+    "spot": "Kolasib Hill / Town Rd",
+    "lat": 24.236,
+    "lng": 92.713,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_aizawl_aizawl_hill_town_rd",
+    "city": "Aizawl",
+    "state": "Mizoram",
+    "spot": "Aizawl Hill / Town Rd",
+    "lat": 23.844,
+    "lng": 92.911,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_champhai_champhai_hill_town_rd",
+    "city": "Champhai",
+    "state": "Mizoram",
+    "spot": "Champhai Hill / Town Rd",
+    "lat": 23.545,
+    "lng": 93.24,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_serchhip_serchhip_hill_town_rd",
+    "city": "Serchhip",
+    "state": "Mizoram",
+    "spot": "Serchhip Hill / Town Rd",
+    "lat": 23.266,
+    "lng": 92.853,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_lunglei_lunglei_hill_town_rd",
+    "city": "Lunglei",
+    "state": "Mizoram",
+    "spot": "Lunglei Hill / Town Rd",
+    "lat": 22.952,
+    "lng": 92.762,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_lawngtlai_lawngtlai_hill_town_rd",
+    "city": "Lawngtlai",
+    "state": "Mizoram",
+    "spot": "Lawngtlai Hill / Town Rd",
+    "lat": 22.369,
+    "lng": 92.735,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "mizoram_saiha_saiha_hill_town_rd",
+    "city": "Saiha",
+    "state": "Mizoram",
+    "spot": "Saiha Hill / Town Rd",
+    "lat": 22.375,
+    "lng": 93.076,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "tripura_west_tripura_west_tripura_hill_town_rd",
+    "city": "West Tripura",
+    "state": "Tripura",
+    "spot": "West Tripura Hill / Town Rd",
+    "lat": 23.753,
+    "lng": 91.4,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "tripura_south_tripura_south_tripura_hill_town_rd",
+    "city": "South Tripura",
+    "state": "Tripura",
+    "spot": "South Tripura Hill / Town Rd",
+    "lat": 23.353,
+    "lng": 91.611,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "tripura_dhalai_dhalai_hill_town_rd",
+    "city": "Dhalai",
+    "state": "Tripura",
+    "spot": "Dhalai Hill / Town Rd",
+    "lat": 23.828,
+    "lng": 91.969,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "tripura_north_tripura_north_tripura_hill_town_rd",
+    "city": "North Tripura",
+    "state": "Tripura",
+    "spot": "North Tripura Hill / Town Rd",
+    "lat": 24.09,
+    "lng": 92.2,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "meghalay_west_garo_hills_west_garo_hills_hill_town_rd",
+    "city": "West Garo Hills",
+    "state": "Meghalaya",
+    "spot": "West Garo Hills Hill / Town Rd",
+    "lat": 25.579,
+    "lng": 90.193,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "meghalay_east_garo_hills_east_garo_hills_hill_town_rd",
+    "city": "East Garo Hills",
+    "state": "Meghalaya",
+    "spot": "East Garo Hills Hill / Town Rd",
+    "lat": 25.713,
+    "lng": 90.697,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "meghalay_south_garo_hills_south_garo_hills_hill_town_rd",
+    "city": "South Garo Hills",
+    "state": "Meghalaya",
+    "spot": "South Garo Hills Hill / Town Rd",
+    "lat": 25.346,
+    "lng": 90.567,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "meghalay_west_khasi_hills_west_khasi_hills_hill_town_rd",
+    "city": "West Khasi Hills",
+    "state": "Meghalaya",
+    "spot": "West Khasi Hills Hill / Town Rd",
+    "lat": 25.512,
+    "lng": 91.17,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "meghalay_ribhoi_ribhoi_hill_town_rd",
+    "city": "Ribhoi",
+    "state": "Meghalaya",
+    "spot": "Ribhoi Hill / Town Rd",
+    "lat": 25.878,
+    "lng": 91.863,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "meghalay_east_khasi_hills_east_khasi_hills_hill_town_rd",
+    "city": "East Khasi Hills",
+    "state": "Meghalaya",
+    "spot": "East Khasi Hills Hill / Town Rd",
+    "lat": 25.386,
+    "lng": 91.827,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "meghalay_jaintia_hills_jaintia_hills_hill_town_rd",
+    "city": "Jaintia Hills",
+    "state": "Meghalaya",
+    "spot": "Jaintia Hills Hill / Town Rd",
+    "lat": 25.39,
+    "lng": 92.403,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_kokrajhar_kokrajhar_hill_town_rd",
+    "city": "Kokrajhar",
+    "state": "Assam",
+    "spot": "Kokrajhar Hill / Town Rd",
+    "lat": 26.515,
+    "lng": 90.124,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_dhubri_dhubri_hill_town_rd",
+    "city": "Dhubri",
+    "state": "Assam",
+    "spot": "Dhubri Hill / Town Rd",
+    "lat": 25.932,
+    "lng": 89.989,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_goalpara_goalpara_hill_town_rd",
+    "city": "Goalpara",
+    "state": "Assam",
+    "spot": "Goalpara Hill / Town Rd",
+    "lat": 26.063,
+    "lng": 90.58,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_barpeta_barpeta_hill_town_rd",
+    "city": "Barpeta",
+    "state": "Assam",
+    "spot": "Barpeta Hill / Town Rd",
+    "lat": 26.378,
+    "lng": 91.054,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_morigaon_morigaon_hill_town_rd",
+    "city": "Morigaon",
+    "state": "Assam",
+    "spot": "Morigaon Hill / Town Rd",
+    "lat": 26.287,
+    "lng": 92.292,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_nagaon_nagaon_hill_town_rd",
+    "city": "Nagaon",
+    "state": "Assam",
+    "spot": "Nagaon Hill / Town Rd",
+    "lat": 26.205,
+    "lng": 92.611,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_sonitpur_sonitpur_hill_town_rd",
+    "city": "Sonitpur",
+    "state": "Assam",
+    "spot": "Sonitpur Hill / Town Rd",
+    "lat": 26.765,
+    "lng": 93.001,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_lakhimpur_lakhimpur_hill_town_rd",
+    "city": "Lakhimpur",
+    "state": "Assam",
+    "spot": "Lakhimpur Hill / Town Rd",
+    "lat": 27.172,
+    "lng": 94.2,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_dhemaji_dhemaji_hill_town_rd",
+    "city": "Dhemaji",
+    "state": "Assam",
+    "spot": "Dhemaji Hill / Town Rd",
+    "lat": 27.546,
+    "lng": 94.557,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_tinsukia_tinsukia_hill_town_rd",
+    "city": "Tinsukia",
+    "state": "Assam",
+    "spot": "Tinsukia Hill / Town Rd",
+    "lat": 27.598,
+    "lng": 95.57,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_dibrugarh_dibrugarh_hill_town_rd",
+    "city": "Dibrugarh",
+    "state": "Assam",
+    "spot": "Dibrugarh Hill / Town Rd",
+    "lat": 27.403,
+    "lng": 94.998,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_sivasagar_sivasagar_hill_town_rd",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "spot": "Sivasagar Hill / Town Rd",
+    "lat": 26.994,
+    "lng": 94.807,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_jorhat_jorhat_hill_town_rd",
+    "city": "Jorhat",
+    "state": "Assam",
+    "spot": "Jorhat Hill / Town Rd",
+    "lat": 26.765,
+    "lng": 94.262,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_golaghat_golaghat_hill_town_rd",
+    "city": "Golaghat",
+    "state": "Assam",
+    "spot": "Golaghat Hill / Town Rd",
+    "lat": 26.327,
+    "lng": 94.006,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_karbi_anglong_karbi_anglong_hill_town_rd",
+    "city": "Karbi Anglong",
+    "state": "Assam",
+    "spot": "Karbi Anglong Hill / Town Rd",
+    "lat": 25.852,
+    "lng": 92.593,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_dima_hasao_dima_hasao_hill_town_rd",
+    "city": "Dima Hasao",
+    "state": "Assam",
+    "spot": "Dima Hasao Hill / Town Rd",
+    "lat": 25.393,
+    "lng": 93.084,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_cachar_cachar_hill_town_rd",
+    "city": "Cachar",
+    "state": "Assam",
+    "spot": "Cachar Hill / Town Rd",
+    "lat": 24.756,
+    "lng": 92.882,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_karimganj_karimganj_hill_town_rd",
+    "city": "Karimganj",
+    "state": "Assam",
+    "spot": "Karimganj Hill / Town Rd",
+    "lat": 24.585,
+    "lng": 92.371,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_hailakandi_hailakandi_hill_town_rd",
+    "city": "Hailakandi",
+    "state": "Assam",
+    "spot": "Hailakandi Hill / Town Rd",
+    "lat": 24.506,
+    "lng": 92.632,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_bongaigaon_bongaigaon_hill_town_rd",
+    "city": "Bongaigaon",
+    "state": "Assam",
+    "spot": "Bongaigaon Hill / Town Rd",
+    "lat": 26.358,
+    "lng": 90.63,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_chirang_chirang_hill_town_rd",
+    "city": "Chirang",
+    "state": "Assam",
+    "spot": "Chirang Hill / Town Rd",
+    "lat": 26.648,
+    "lng": 90.642,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_kamrup_kamrup_hill_town_rd",
+    "city": "Kamrup",
+    "state": "Assam",
+    "spot": "Kamrup Hill / Town Rd",
+    "lat": 26.146,
+    "lng": 91.226,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_kamrup_metropolitan_kamrup_metropolitan_hill_town_rd",
+    "city": "Kamrup Metropolitan",
+    "state": "Assam",
+    "spot": "Kamrup Metropolitan Hill / Town Rd",
+    "lat": 26.054,
+    "lng": 92.008,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_nalbari_nalbari_hill_town_rd",
+    "city": "Nalbari",
+    "state": "Assam",
+    "spot": "Nalbari Hill / Town Rd",
+    "lat": 26.359,
+    "lng": 91.402,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_baksa_baksa_hill_town_rd",
+    "city": "Baksa",
+    "state": "Assam",
+    "spot": "Baksa Hill / Town Rd",
+    "lat": 26.648,
+    "lng": 91.457,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_darrang_darrang_hill_town_rd",
+    "city": "Darrang",
+    "state": "Assam",
+    "spot": "Darrang Hill / Town Rd",
+    "lat": 26.438,
+    "lng": 92.008,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "assam_udalguri_udalguri_hill_town_rd",
+    "city": "Udalguri",
+    "state": "Assam",
+    "spot": "Udalguri Hill / Town Rd",
+    "lat": 26.709,
+    "lng": 92.052,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "west_ben_paschim_medinipur_paschim_medinipur_district_road",
+    "city": "Paschim Medinipur",
+    "state": "West Bengal",
+    "spot": "Paschim Medinipur District Road",
+    "lat": 22.354,
+    "lng": 87.243,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_purba_champaran_purba_champaran_district_road",
+    "city": "Purba Champaran",
+    "state": "Bihar",
+    "spot": "Purba Champaran District Road",
+    "lat": 26.64,
+    "lng": 84.903,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "west_ben_purba_medinipur_purba_medinipur_district_road",
+    "city": "Purba Medinipur",
+    "state": "West Bengal",
+    "spot": "Purba Medinipur District Road",
+    "lat": 22.058,
+    "lng": 87.749,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_muzaffarpur_muzaffarpur_district_road",
+    "city": "Muzaffarpur",
+    "state": "Bihar",
+    "spot": "Muzaffarpur District Road",
+    "lat": 26.148,
+    "lng": 85.334,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_azamgarh_azamgarh_district_road",
+    "city": "Azamgarh",
+    "state": "Uttar Pradesh",
+    "spot": "Azamgarh District Road",
+    "lat": 26.043,
+    "lng": 83.021,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_jaunpur_jaunpur_district_road",
+    "city": "Jaunpur",
+    "state": "Uttar Pradesh",
+    "spot": "Jaunpur District Road",
+    "lat": 25.794,
+    "lng": 82.489,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_madhubani_madhubani_district_road",
+    "city": "Madhubani",
+    "state": "Bihar",
+    "spot": "Madhubani District Road",
+    "lat": 26.356,
+    "lng": 86.225,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_sitapur_sitapur_district_road",
+    "city": "Sitapur",
+    "state": "Uttar Pradesh",
+    "spot": "Sitapur District Road",
+    "lat": 27.503,
+    "lng": 80.835,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_gaya_gaya_district_road",
+    "city": "Gaya",
+    "state": "Bihar",
+    "spot": "Gaya District Road",
+    "lat": 24.679,
+    "lng": 85.009,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_samastipur_samastipur_district_road",
+    "city": "Samastipur",
+    "state": "Bihar",
+    "spot": "Samastipur District Road",
+    "lat": 25.777,
+    "lng": 86.008,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_hardoi_hardoi_district_road",
+    "city": "Hardoi",
+    "state": "Uttar Pradesh",
+    "spot": "Hardoi District Road",
+    "lat": 27.338,
+    "lng": 80.1,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "chhattis_raipur_raipur_district_road",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "spot": "Raipur District Road",
+    "lat": 20.829,
+    "lng": 82.127,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "andhra_p_mahbubnagar_mahbubnagar_district_road",
+    "city": "Mahbubnagar",
+    "state": "Andhra Pradesh",
+    "spot": "Mahbubnagar District Road",
+    "lat": 16.535,
+    "lng": 78.026,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_kheri_kheri_district_road",
+    "city": "Kheri",
+    "state": "Uttar Pradesh",
+    "spot": "Kheri District Road",
+    "lat": 28.182,
+    "lng": 80.717,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "west_ben_maldah_maldah_district_road",
+    "city": "Maldah",
+    "state": "West Bengal",
+    "spot": "Maldah District Road",
+    "lat": 25.098,
+    "lng": 88.116,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_saran_saran_district_road",
+    "city": "Saran",
+    "state": "Bihar",
+    "spot": "Saran District Road",
+    "lat": 25.923,
+    "lng": 84.774,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_darbhanga_darbhanga_district_road",
+    "city": "Darbhanga",
+    "state": "Bihar",
+    "spot": "Darbhanga District Road",
+    "lat": 26.156,
+    "lng": 86.034,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_pashchim_champaran_pashchim_champaran_district_road",
+    "city": "Pashchim Champaran",
+    "state": "Bihar",
+    "spot": "Pashchim Champaran District Road",
+    "lat": 27.052,
+    "lng": 84.334,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_sultanpur_sultanpur_district_road",
+    "city": "Sultanpur",
+    "state": "Uttar Pradesh",
+    "spot": "Sultanpur District Road",
+    "lat": 26.315,
+    "lng": 81.991,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_ghazipur_ghazipur_district_road",
+    "city": "Ghazipur",
+    "state": "Uttar Pradesh",
+    "spot": "Ghazipur District Road",
+    "lat": 25.601,
+    "lng": 83.51,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "west_ben_bankura_bankura_district_road",
+    "city": "Bankura",
+    "state": "West Bengal",
+    "spot": "Bankura District Road",
+    "lat": 23.133,
+    "lng": 87.206,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_kushinagar_kushinagar_district_road",
+    "city": "Kushinagar",
+    "state": "Uttar Pradesh",
+    "spot": "Kushinagar District Road",
+    "lat": 26.918,
+    "lng": 83.834,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "west_ben_birbhum_birbhum_district_road",
+    "city": "Birbhum",
+    "state": "West Bengal",
+    "spot": "Birbhum District Road",
+    "lat": 24.062,
+    "lng": 87.698,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_vaishali_vaishali_district_road",
+    "city": "Vaishali",
+    "state": "Bihar",
+    "spot": "Vaishali District Road",
+    "lat": 25.746,
+    "lng": 85.399,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_bahraich_bahraich_district_road",
+    "city": "Bahraich",
+    "state": "Uttar Pradesh",
+    "spot": "Bahraich District Road",
+    "lat": 27.73,
+    "lng": 81.477,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "tamil_na_viluppuram_viluppuram_district_road",
+    "city": "Viluppuram",
+    "state": "Tamil Nadu",
+    "spot": "Viluppuram District Road",
+    "lat": 11.976,
+    "lng": 79.172,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_gonda_gonda_district_road",
+    "city": "Gonda",
+    "state": "Uttar Pradesh",
+    "spot": "Gonda District Road",
+    "lat": 27.111,
+    "lng": 81.927,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_sitamarhi_sitamarhi_district_road",
+    "city": "Sitamarhi",
+    "state": "Bihar",
+    "spot": "Sitamarhi District Road",
+    "lat": 26.572,
+    "lng": 85.586,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_rae_bareli_rae_bareli_district_road",
+    "city": "Rae Bareli",
+    "state": "Uttar Pradesh",
+    "spot": "Rae Bareli District Road",
+    "lat": 26.207,
+    "lng": 81.221,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "chhattis_durg_durg_district_road",
+    "city": "Durg",
+    "state": "Chhattisgarh",
+    "spot": "Durg District Road",
+    "lat": 21.201,
+    "lng": 81.402,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_siwan_siwan_district_road",
+    "city": "Siwan",
+    "state": "Bihar",
+    "spot": "Siwan District Road",
+    "lat": 26.13,
+    "lng": 84.392,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_purnia_purnia_district_road",
+    "city": "Purnia",
+    "state": "Bihar",
+    "spot": "Purnia District Road",
+    "lat": 25.779,
+    "lng": 87.414,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_bara_banki_bara_banki_district_road",
+    "city": "Bara Banki",
+    "state": "Uttar Pradesh",
+    "spot": "Bara Banki District Road",
+    "lat": 26.941,
+    "lng": 81.384,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_ballia_ballia_district_road",
+    "city": "Ballia",
+    "state": "Uttar Pradesh",
+    "spot": "Ballia District Road",
+    "lat": 25.873,
+    "lng": 84.129,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_pratapgarh_pratapgarh_district_road",
+    "city": "Pratapgarh",
+    "state": "Uttar Pradesh",
+    "spot": "Pratapgarh District Road",
+    "lat": 25.874,
+    "lng": 81.833,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "gujarat_banas_kantha_banas_kantha_district_road",
+    "city": "Banas Kantha",
+    "state": "Gujarat",
+    "spot": "Banas Kantha District Road",
+    "lat": 24.27,
+    "lng": 72.171,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_unnao_unnao_district_road",
+    "city": "Unnao",
+    "state": "Uttar Pradesh",
+    "spot": "Unnao District Road",
+    "lat": 26.573,
+    "lng": 80.616,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_deoria_deoria_district_road",
+    "city": "Deoria",
+    "state": "Uttar Pradesh",
+    "spot": "Deoria District Road",
+    "lat": 26.424,
+    "lng": 83.765,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_katihar_katihar_district_road",
+    "city": "Katihar",
+    "state": "Bihar",
+    "spot": "Katihar District Road",
+    "lat": 25.543,
+    "lng": 87.644,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "west_ben_uttar_dinajpur_uttar_dinajpur_district_road",
+    "city": "Uttar Dinajpur",
+    "state": "West Bengal",
+    "spot": "Uttar Dinajpur District Road",
+    "lat": 25.87,
+    "lng": 87.967,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_rohtas_rohtas_district_road",
+    "city": "Rohtas",
+    "state": "Bihar",
+    "spot": "Rohtas District Road",
+    "lat": 24.939,
+    "lng": 84.022,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "west_ben_puruliya_puruliya_district_road",
+    "city": "Puruliya",
+    "state": "West Bengal",
+    "spot": "Puruliya District Road",
+    "lat": 23.202,
+    "lng": 86.301,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "jharkhan_ranchi_ranchi_district_road",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "spot": "Ranchi District Road",
+    "lat": 23.3,
+    "lng": 85.389,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_nalanda_nalanda_district_road",
+    "city": "Nalanda",
+    "state": "Bihar",
+    "spot": "Nalanda District Road",
+    "lat": 25.215,
+    "lng": 85.453,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "west_ben_koch_bihar_koch_bihar_district_road",
+    "city": "Koch Bihar",
+    "state": "West Bengal",
+    "spot": "Koch Bihar District Road",
+    "lat": 26.256,
+    "lng": 89.424,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_araria_araria_district_road",
+    "city": "Araria",
+    "state": "Bihar",
+    "spot": "Araria District Road",
+    "lat": 26.265,
+    "lng": 87.363,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_bhojpur_bhojpur_district_road",
+    "city": "Bhojpur",
+    "state": "Bihar",
+    "spot": "Bhojpur District Road",
+    "lat": 25.453,
+    "lng": 84.565,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "andhra_p_srikakulam_srikakulam_district_road",
+    "city": "Srikakulam",
+    "state": "Andhra Pradesh",
+    "spot": "Srikakulam District Road",
+    "lat": 18.623,
+    "lng": 83.972,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_mahrajganj_mahrajganj_district_road",
+    "city": "Mahrajganj",
+    "state": "Uttar Pradesh",
+    "spot": "Mahrajganj District Road",
+    "lat": 27.179,
+    "lng": 83.491,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "jharkhan_dhanbad_dhanbad_district_road",
+    "city": "Dhanbad",
+    "state": "Jharkhand",
+    "spot": "Dhanbad District Road",
+    "lat": 23.838,
+    "lng": 86.469,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "chhattis_bilaspur_bilaspur_district_road",
+    "city": "Bilaspur",
+    "state": "Chhattisgarh",
+    "spot": "Bilaspur District Road",
+    "lat": 22.413,
+    "lng": 81.838,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_fatehpur_fatehpur_district_road",
+    "city": "Fatehpur",
+    "state": "Uttar Pradesh",
+    "spot": "Fatehpur District Road",
+    "lat": 25.833,
+    "lng": 80.915,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "rajastha_barmer_barmer_district_road",
+    "city": "Barmer",
+    "state": "Rajasthan",
+    "spot": "Barmer District Road",
+    "lat": 25.58,
+    "lng": 71.619,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_gopalganj_gopalganj_district_road",
+    "city": "Gopalganj",
+    "state": "Bihar",
+    "spot": "Gopalganj District Road",
+    "lat": 26.424,
+    "lng": 84.373,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_siddharthnagar_siddharthnagar_district_road",
+    "city": "Siddharthnagar",
+    "state": "Uttar Pradesh",
+    "spot": "Siddharthnagar District Road",
+    "lat": 27.261,
+    "lng": 82.87,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_aurangabad_aurangabad_district_road",
+    "city": "Aurangabad",
+    "state": "Bihar",
+    "spot": "Aurangabad District Road",
+    "lat": 24.807,
+    "lng": 84.415,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "orissa_mayurbhanj_mayurbhanj_district_road",
+    "city": "Mayurbhanj",
+    "state": "Orissa",
+    "spot": "Mayurbhanj District Road",
+    "lat": 21.914,
+    "lng": 86.398,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_mirzapur_mirzapur_district_road",
+    "city": "Mirzapur",
+    "state": "Uttar Pradesh",
+    "spot": "Mirzapur District Road",
+    "lat": 24.934,
+    "lng": 82.647,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_faizabad_faizabad_district_road",
+    "city": "Faizabad",
+    "state": "Uttar Pradesh",
+    "spot": "Faizabad District Road",
+    "lat": 26.663,
+    "lng": 81.975,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_basti_basti_district_road",
+    "city": "Basti",
+    "state": "Uttar Pradesh",
+    "spot": "Basti District Road",
+    "lat": 26.832,
+    "lng": 82.551,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "jharkhan_giridih_giridih_district_road",
+    "city": "Giridih",
+    "state": "Jharkhand",
+    "spot": "Giridih District Road",
+    "lat": 24.335,
+    "lng": 86.165,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_ambedkar_nagar_ambedkar_nagar_district_road",
+    "city": "Ambedkar Nagar",
+    "state": "Uttar Pradesh",
+    "spot": "Ambedkar Nagar District Road",
+    "lat": 26.406,
+    "lng": 82.569,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "madhya_p_rewa_rewa_district_road",
+    "city": "Rewa",
+    "state": "Madhya Pradesh",
+    "spot": "Rewa District Road",
+    "lat": 24.756,
+    "lng": 81.655,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "chhattis_surguja_surguja_district_road",
+    "city": "Surguja",
+    "state": "Chhattisgarh",
+    "spot": "Surguja District Road",
+    "lat": 23.367,
+    "lng": 83.34,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "orissa_baleshwar_baleshwar_district_road",
+    "city": "Baleshwar",
+    "state": "Orissa",
+    "spot": "Baleshwar District Road",
+    "lat": 21.519,
+    "lng": 86.894,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "jharkhan_purbi_singhbhum_purbi_singhbhum_district_road",
+    "city": "Purbi Singhbhum",
+    "state": "Jharkhand",
+    "spot": "Purbi Singhbhum District Road",
+    "lat": 22.616,
+    "lng": 86.387,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_supaul_supaul_district_road",
+    "city": "Supaul",
+    "state": "Bihar",
+    "spot": "Supaul District Road",
+    "lat": 26.28,
+    "lng": 86.783,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_nawada_nawada_district_road",
+    "city": "Nawada",
+    "state": "Bihar",
+    "spot": "Nawada District Road",
+    "lat": 24.818,
+    "lng": 85.524,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_balrampur_balrampur_district_road",
+    "city": "Balrampur",
+    "state": "Uttar Pradesh",
+    "spot": "Balrampur District Road",
+    "lat": 27.447,
+    "lng": 82.404,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "gujarat_dohad_dohad_district_road",
+    "city": "Dohad",
+    "state": "Gujarat",
+    "spot": "Dohad District Road",
+    "lat": 22.918,
+    "lng": 74.137,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "jharkhan_bokaro_bokaro_district_road",
+    "city": "Bokaro",
+    "state": "Jharkhand",
+    "spot": "Bokaro District Road",
+    "lat": 23.694,
+    "lng": 85.997,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_banka_banka_district_road",
+    "city": "Banka",
+    "state": "Bihar",
+    "spot": "Banka District Road",
+    "lat": 24.831,
+    "lng": 86.818,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_madhepura_madhepura_district_road",
+    "city": "Madhepura",
+    "state": "Bihar",
+    "spot": "Madhepura District Road",
+    "lat": 25.783,
+    "lng": 86.937,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_chandauli_chandauli_district_road",
+    "city": "Chandauli",
+    "state": "Uttar Pradesh",
+    "spot": "Chandauli District Road",
+    "lat": 25.123,
+    "lng": 83.248,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "jharkhan_palamu_palamu_district_road",
+    "city": "Palamu",
+    "state": "Jharkhand",
+    "spot": "Palamu District Road",
+    "lat": 24.214,
+    "lng": 84.176,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "bihar_saharsa_saharsa_district_road",
+    "city": "Saharsa",
+    "state": "Bihar",
+    "spot": "Saharsa District Road",
+    "lat": 25.838,
+    "lng": 86.613,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttarakh_hardwar_hardwar_district_road",
+    "city": "Hardwar",
+    "state": "Uttarakhand",
+    "spot": "Hardwar District Road",
+    "lat": 29.892,
+    "lng": 78.001,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "madhya_p_khargone_west_nimar_khargone_west_nimar_district_road",
+    "city": "Khargone (West Nimar)",
+    "state": "Madhya Pradesh",
+    "spot": "Khargone (West Nimar) District Road",
+    "lat": 21.961,
+    "lng": 75.755,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_mainpuri_mainpuri_district_road",
+    "city": "Mainpuri",
+    "state": "Uttar Pradesh",
+    "spot": "Mainpuri District Road",
+    "lat": 27.2,
+    "lng": 79.077,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "rajastha_jalor_jalor_district_road",
+    "city": "Jalor",
+    "state": "Rajasthan",
+    "spot": "Jalor District Road",
+    "lat": 25.21,
+    "lng": 72.315,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "orissa_jajapur_jajapur_district_road",
+    "city": "Jajapur",
+    "state": "Orissa",
+    "spot": "Jajapur District Road",
+    "lat": 20.873,
+    "lng": 86.121,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "orissa_kendujhar_kendujhar_district_road",
+    "city": "Kendujhar",
+    "state": "Orissa",
+    "spot": "Kendujhar District Road",
+    "lat": 21.588,
+    "lng": 85.671,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "uttar_pr_banda_banda_district_road",
+    "city": "Banda",
+    "state": "Uttar Pradesh",
+    "spot": "Banda District Road",
+    "lat": 25.445,
+    "lng": 80.562,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "rajastha_banswara_banswara_district_road",
+    "city": "Banswara",
+    "state": "Rajasthan",
+    "spot": "Banswara District Road",
+    "lat": 23.491,
+    "lng": 74.353,
+    "difficulty": "hard",
+    "clueLevel": "minimal"
+  },
+  {
+    "id": "jammu_an_srinagar_srinagar_town_street",
+    "city": "Srinagar",
+    "state": "Jammu And Kashmir",
+    "spot": "Srinagar Town Street",
+    "lat": 34.158,
+    "lng": 74.938,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "himachal_shimla_shimla_town_street",
+    "city": "Shimla",
+    "state": "Himachal Pradesh",
+    "spot": "Shimla Town Street",
+    "lat": 31.24,
+    "lng": 77.717,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_ludhiana_ludhiana_town_street",
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "spot": "Ludhiana Town Street",
+    "lat": 30.788,
+    "lng": 75.825,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "chandiga_chandigarh_chandigarh_town_street",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "spot": "Chandigarh Town Street",
+    "lat": 30.73,
+    "lng": 76.781,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "uttarakh_dehradun_dehradun_town_street",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "spot": "Dehradun Town Street",
+    "lat": 30.459,
+    "lng": 77.93,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_faridabad_faridabad_town_street",
+    "city": "Faridabad",
+    "state": "Haryana",
+    "spot": "Faridabad Town Street",
+    "lat": 28.33,
+    "lng": 77.313,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "nct_of_d_new_delhi_new_delhi_town_street",
+    "city": "New Delhi",
+    "state": "Nct Of Delhi",
+    "spot": "New Delhi Town Street",
+    "lat": 28.611,
+    "lng": 77.221,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_kota_kota_town_street",
+    "city": "Kota",
+    "state": "Rajasthan",
+    "spot": "Kota Town Street",
+    "lat": 25.193,
+    "lng": 76.014,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "uttar_pr_ghaziabad_ghaziabad_town_street",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "spot": "Ghaziabad Town Street",
+    "lat": 28.735,
+    "lng": 77.703,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "bihar_patna_patna_town_street",
+    "city": "Patna",
+    "state": "Bihar",
+    "spot": "Patna Town Street",
+    "lat": 25.467,
+    "lng": 85.193,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_kolkata_kolkata_town_street",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "spot": "Kolkata Town Street",
+    "lat": 22.57,
+    "lng": 88.374,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "jharkhan_dhanbad_dhanbad_town_street",
+    "city": "Dhanbad",
+    "state": "Jharkhand",
+    "spot": "Dhanbad Town Street",
+    "lat": 23.838,
+    "lng": 86.469,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "orissa_khordha_khordha_town_street",
+    "city": "Khordha",
+    "state": "Orissa",
+    "spot": "Khordha Town Street",
+    "lat": 20.052,
+    "lng": 85.504,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_durg_durg_town_street",
+    "city": "Durg",
+    "state": "Chhattisgarh",
+    "spot": "Durg Town Street",
+    "lat": 21.201,
+    "lng": 81.402,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_bhopal_bhopal_town_street",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "spot": "Bhopal Town Street",
+    "lat": 23.493,
+    "lng": 77.397,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_ahmadabad_ahmadabad_town_street",
+    "city": "Ahmadabad",
+    "state": "Gujarat",
+    "spot": "Ahmadabad Town Street",
+    "lat": 22.743,
+    "lng": 72.296,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "daman_an_daman_daman_town_street",
+    "city": "Daman",
+    "state": "Daman And Diu",
+    "spot": "Daman Town Street",
+    "lat": 20.422,
+    "lng": 72.84,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "dadra_an_dadra_and_nagar_haveli_dadra_and_nagar_haveli_town_street",
+    "city": "Dadra AND Nagar Haveli",
+    "state": "Dadra And Nagar Haveli",
+    "spot": "Dadra AND Nagar Haveli Town Street",
+    "lat": 20.207,
+    "lng": 73.008,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_mumbai_suburban_mumbai_suburban_town_street",
+    "city": "Mumbai Suburban",
+    "state": "Maharashtra",
+    "spot": "Mumbai Suburban Town Street",
+    "lat": 19.124,
+    "lng": 72.9,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andhra_p_hyderabad_hyderabad_town_street",
+    "city": "Hyderabad",
+    "state": "Andhra Pradesh",
+    "spot": "Hyderabad Town Street",
+    "lat": 17.389,
+    "lng": 78.457,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "karnatak_bangalore_bangalore_town_street",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "spot": "Bangalore Town Street",
+    "lat": 12.944,
+    "lng": 77.553,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "goa_south_goa_south_goa_town_street",
+    "city": "South Goa",
+    "state": "Goa",
+    "spot": "South Goa Town Street",
+    "lat": 15.196,
+    "lng": 74.122,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "lakshadw_lakshadweep_lakshadweep_town_street",
+    "city": "Lakshadweep",
+    "state": "Lakshadweep",
+    "spot": "Lakshadweep Town Street",
+    "lat": 11.277,
+    "lng": 74.043,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "kerala_ernakulam_ernakulam_town_street",
+    "city": "Ernakulam",
+    "state": "Kerala",
+    "spot": "Ernakulam Town Street",
+    "lat": 10.045,
+    "lng": 76.498,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_chennai_chennai_town_street",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "spot": "Chennai Town Street",
+    "lat": 13.066,
+    "lng": 80.25,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "pondiche_yanam_yanam_town_street",
+    "city": "Yanam",
+    "state": "Pondicherry",
+    "spot": "Yanam Town Street",
+    "lat": 16.732,
+    "lng": 82.207,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andaman__south_andaman_south_andaman_town_street",
+    "city": "South Andaman",
+    "state": "Andaman And Nicobar Islands",
+    "spot": "South Andaman Town Street",
+    "lat": 10.704,
+    "lng": 92.489,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_an_jammu_jammu_town_street",
+    "city": "Jammu",
+    "state": "Jammu And Kashmir",
+    "spot": "Jammu Town Street",
+    "lat": 32.751,
+    "lng": 74.905,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_solan_solan_town_street",
+    "city": "Solan",
+    "state": "Himachal Pradesh",
+    "spot": "Solan Town Street",
+    "lat": 31.057,
+    "lng": 76.852,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_sahibzada_ajit_singh_nagar_sahibzada_ajit_singh_nagar_town_street",
+    "city": "Sahibzada Ajit Singh Nagar",
+    "state": "Punjab",
+    "spot": "Sahibzada Ajit Singh Nagar Town Street",
+    "lat": 30.647,
+    "lng": 76.751,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_hardwar_hardwar_town_street",
+    "city": "Hardwar",
+    "state": "Uttarakhand",
+    "spot": "Hardwar Town Street",
+    "lat": 29.892,
+    "lng": 78.001,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_gurgaon_gurgaon_town_street",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "spot": "Gurgaon Town Street",
+    "lat": 28.369,
+    "lng": 76.942,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "nct_of_d_central_central_town_street",
+    "city": "Central",
+    "state": "Nct Of Delhi",
+    "spot": "Central Town Street",
+    "lat": 28.642,
+    "lng": 77.221,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_jaipur_jaipur_town_street",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "spot": "Jaipur Town Street",
+    "lat": 27.151,
+    "lng": 75.754,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_lucknow_lucknow_town_street",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "spot": "Lucknow Town Street",
+    "lat": 26.831,
+    "lng": 80.917,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "bihar_munger_munger_town_street",
+    "city": "Munger",
+    "state": "Bihar",
+    "spot": "Munger Town Street",
+    "lat": 25.222,
+    "lng": 86.518,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_haora_haora_town_street",
+    "city": "Haora",
+    "state": "West Bengal",
+    "spot": "Haora Town Street",
+    "lat": 22.499,
+    "lng": 88.036,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "jharkhan_purbi_singhbhum_purbi_singhbhum_town_street",
+    "city": "Purbi Singhbhum",
+    "state": "Jharkhand",
+    "spot": "Purbi Singhbhum Town Street",
+    "lat": 22.616,
+    "lng": 86.387,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "orissa_jharsuguda_jharsuguda_town_street",
+    "city": "Jharsuguda",
+    "state": "Orissa",
+    "spot": "Jharsuguda Town Street",
+    "lat": 21.801,
+    "lng": 84.018,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_korba_korba_town_street",
+    "city": "Korba",
+    "state": "Chhattisgarh",
+    "spot": "Korba Town Street",
+    "lat": 22.516,
+    "lng": 82.636,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_indore_indore_town_street",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "spot": "Indore Town Street",
+    "lat": 22.711,
+    "lng": 75.806,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_surat_surat_town_street",
+    "city": "Surat",
+    "state": "Gujarat",
+    "spot": "Surat Town Street",
+    "lat": 21.19,
+    "lng": 72.951,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "daman_an_diu_diu_town_street",
+    "city": "Diu",
+    "state": "Daman And Diu",
+    "spot": "Diu Town Street",
+    "lat": 20.719,
+    "lng": 70.931,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_mumbai_mumbai_town_street",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "spot": "Mumbai Town Street",
+    "lat": 18.95,
+    "lng": 72.865,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andhra_p_rangareddy_rangareddy_town_street",
+    "city": "Rangareddy",
+    "state": "Andhra Pradesh",
+    "spot": "Rangareddy Town Street",
+    "lat": 17.283,
+    "lng": 78.108,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "karnatak_dharwad_dharwad_town_street",
+    "city": "Dharwad",
+    "state": "Karnataka",
+    "spot": "Dharwad Town Street",
+    "lat": 15.369,
+    "lng": 75.135,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "goa_north_goa_north_goa_town_street",
+    "city": "North Goa",
+    "state": "Goa",
+    "spot": "North Goa Town Street",
+    "lat": 15.534,
+    "lng": 74.019,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "kerala_thrissur_thrissur_town_street",
+    "city": "Thrissur",
+    "state": "Kerala",
+    "spot": "Thrissur Town Street",
+    "lat": 10.478,
+    "lng": 76.273,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_kanniyakumari_kanniyakumari_town_street",
+    "city": "Kanniyakumari",
+    "state": "Tamil Nadu",
+    "spot": "Kanniyakumari Town Street",
+    "lat": 8.329,
+    "lng": 77.355,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "pondiche_mahe_mahe_town_street",
+    "city": "Mahe",
+    "state": "Pondicherry",
+    "spot": "Mahe Town Street",
+    "lat": 11.702,
+    "lng": 75.538,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andaman__north_and_middle_andaman_north_and_middle_andaman_town_street",
+    "city": "North  AND Middle Andaman",
+    "state": "Andaman And Nicobar Islands",
+    "spot": "North  AND Middle Andaman Town Street",
+    "lat": 12.612,
+    "lng": 92.832,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_an_leh_ladakh_leh_ladakh_town_street",
+    "city": "Leh(Ladakh)",
+    "state": "Jammu And Kashmir",
+    "spot": "Leh(Ladakh) Town Street",
+    "lat": 34.166,
+    "lng": 78.077,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_kullu_kullu_town_street",
+    "city": "Kullu",
+    "state": "Himachal Pradesh",
+    "spot": "Kullu Town Street",
+    "lat": 31.881,
+    "lng": 77.454,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_amritsar_amritsar_town_street",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "spot": "Amritsar Town Street",
+    "lat": 31.768,
+    "lng": 74.834,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_nainital_nainital_town_street",
+    "city": "Nainital",
+    "state": "Uttarakhand",
+    "spot": "Nainital Town Street",
+    "lat": 29.294,
+    "lng": 79.416,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_panchkula_panchkula_town_street",
+    "city": "Panchkula",
+    "state": "Haryana",
+    "spot": "Panchkula Town Street",
+    "lat": 30.7,
+    "lng": 76.992,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "nct_of_d_east_east_town_street",
+    "city": "East",
+    "state": "Nct Of Delhi",
+    "spot": "East Town Street",
+    "lat": 28.625,
+    "lng": 77.3,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_ajmer_ajmer_town_street",
+    "city": "Ajmer",
+    "state": "Rajasthan",
+    "spot": "Ajmer Town Street",
+    "lat": 26.326,
+    "lng": 74.715,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_gautam_buddha_nagar_gautam_buddha_nagar_town_street",
+    "city": "Gautam Buddha Nagar",
+    "state": "Uttar Pradesh",
+    "spot": "Gautam Buddha Nagar Town Street",
+    "lat": 28.382,
+    "lng": 77.584,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "bihar_bhagalpur_bhagalpur_town_street",
+    "city": "Bhagalpur",
+    "state": "Bihar",
+    "spot": "Bhagalpur Town Street",
+    "lat": 25.282,
+    "lng": 87.135,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_north_twenty_four_parganas_north_twenty_four_parganas_town_street",
+    "city": "North Twenty Four Parganas",
+    "state": "West Bengal",
+    "spot": "North Twenty Four Parganas Town Street",
+    "lat": 22.806,
+    "lng": 88.66,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_bokaro_bokaro_town_street",
+    "city": "Bokaro",
+    "state": "Jharkhand",
+    "spot": "Bokaro Town Street",
+    "lat": 23.694,
+    "lng": 85.997,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "orissa_sundargarh_sundargarh_town_street",
+    "city": "Sundargarh",
+    "state": "Orissa",
+    "spot": "Sundargarh Town Street",
+    "lat": 22.06,
+    "lng": 83.934,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_raipur_raipur_town_street",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "spot": "Raipur Town Street",
+    "lat": 20.829,
+    "lng": 82.127,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_gwalior_gwalior_town_street",
+    "city": "Gwalior",
+    "state": "Madhya Pradesh",
+    "spot": "Gwalior Town Street",
+    "lat": 26.022,
+    "lng": 78.152,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "gujarat_rajkot_rajkot_town_street",
+    "city": "Rajkot",
+    "state": "Gujarat",
+    "spot": "Rajkot Town Street",
+    "lat": 22.347,
+    "lng": 70.769,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "maharash_thane_thane_town_street",
+    "city": "Thane",
+    "state": "Maharashtra",
+    "spot": "Thane Town Street",
+    "lat": 19.606,
+    "lng": 73.152,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andhra_p_visakhapatnam_visakhapatnam_town_street",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "spot": "Visakhapatnam Town Street",
+    "lat": 17.897,
+    "lng": 82.566,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_dakshina_kannada_dakshina_kannada_town_street",
+    "city": "Dakshina Kannada",
+    "state": "Karnataka",
+    "spot": "Dakshina Kannada Town Street",
+    "lat": 12.822,
+    "lng": 75.226,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "kerala_kozhikode_kozhikode_town_street",
+    "city": "Kozhikode",
+    "state": "Kerala",
+    "spot": "Kozhikode Town Street",
+    "lat": 11.464,
+    "lng": 75.88,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_coimbatore_coimbatore_town_street",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "spot": "Coimbatore Town Street",
+    "lat": 10.811,
+    "lng": 77.078,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "pondiche_pondicherry_pondicherry_town_street",
+    "city": "PONDICHERRY",
+    "state": "Pondicherry",
+    "spot": "PONDICHERRY Town Street",
+    "lat": 11.933,
+    "lng": 79.798,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andaman__nicobars_nicobars_town_street",
+    "city": "Nicobars",
+    "state": "Andaman And Nicobar Islands",
+    "spot": "Nicobars Town Street",
+    "lat": 7,
+    "lng": 93.81,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_an_anantnag_anantnag_town_street",
+    "city": "Anantnag",
+    "state": "Jammu And Kashmir",
+    "spot": "Anantnag Town Street",
+    "lat": 33.783,
+    "lng": 75.291,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_sirmaur_sirmaur_town_street",
+    "city": "Sirmaur",
+    "state": "Himachal Pradesh",
+    "spot": "Sirmaur Town Street",
+    "lat": 30.701,
+    "lng": 77.447,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_jalandhar_jalandhar_town_street",
+    "city": "Jalandhar",
+    "state": "Punjab",
+    "spot": "Jalandhar Town Street",
+    "lat": 31.293,
+    "lng": 75.569,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_udham_singh_nagar_udham_singh_nagar_town_street",
+    "city": "Udham Singh Nagar",
+    "state": "Uttarakhand",
+    "spot": "Udham Singh Nagar Town Street",
+    "lat": 29.045,
+    "lng": 79.437,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_panipat_panipat_town_street",
+    "city": "Panipat",
+    "state": "Haryana",
+    "spot": "Panipat Town Street",
+    "lat": 29.328,
+    "lng": 76.902,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "nct_of_d_west_west_town_street",
+    "city": "West",
+    "state": "Nct Of Delhi",
+    "spot": "West Town Street",
+    "lat": 28.655,
+    "lng": 77.084,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_bikaner_bikaner_town_street",
+    "city": "Bikaner",
+    "state": "Rajasthan",
+    "spot": "Bikaner Town Street",
+    "lat": 28.119,
+    "lng": 73.113,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_kanpur_nagar_kanpur_nagar_town_street",
+    "city": "Kanpur Nagar",
+    "state": "Uttar Pradesh",
+    "spot": "Kanpur Nagar Town Street",
+    "lat": 26.44,
+    "lng": 80.27,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "bihar_begusarai_begusarai_town_street",
+    "city": "Begusarai",
+    "state": "Bihar",
+    "spot": "Begusarai Town Street",
+    "lat": 25.512,
+    "lng": 86.09,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_darjiling_darjiling_town_street",
+    "city": "Darjiling",
+    "state": "West Bengal",
+    "spot": "Darjiling Town Street",
+    "lat": 26.832,
+    "lng": 88.31,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_ramgarh_ramgarh_town_street",
+    "city": "Ramgarh",
+    "state": "Jharkhand",
+    "spot": "Ramgarh Town Street",
+    "lat": 23.678,
+    "lng": 85.518,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "orissa_sambalpur_sambalpur_town_street",
+    "city": "Sambalpur",
+    "state": "Orissa",
+    "spot": "Sambalpur Town Street",
+    "lat": 21.552,
+    "lng": 84.159,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_koriya_koriya_town_street",
+    "city": "Koriya",
+    "state": "Chhattisgarh",
+    "spot": "Koriya Town Street",
+    "lat": 23.428,
+    "lng": 82.319,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_jabalpur_jabalpur_town_street",
+    "city": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "spot": "Jabalpur Town Street",
+    "lat": 23.22,
+    "lng": 79.981,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_vadodara_vadodara_town_street",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "spot": "Vadodara Town Street",
+    "lat": 22.315,
+    "lng": 73.356,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_nagpur_nagpur_town_street",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "spot": "Nagpur Town Street",
+    "lat": 21.149,
+    "lng": 79.018,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andhra_p_krishna_krishna_town_street",
+    "city": "Krishna",
+    "state": "Andhra Pradesh",
+    "spot": "Krishna Town Street",
+    "lat": 16.428,
+    "lng": 81.063,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_mysore_mysore_town_street",
+    "city": "Mysore",
+    "state": "Karnataka",
+    "spot": "Mysore Town Street",
+    "lat": 12.196,
+    "lng": 76.612,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "kerala_kannur_kannur_town_street",
+    "city": "Kannur",
+    "state": "Kerala",
+    "spot": "Kannur Town Street",
+    "lat": 11.987,
+    "lng": 75.563,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "tamil_na_thiruvallur_thiruvallur_town_street",
+    "city": "Thiruvallur",
+    "state": "Tamil Nadu",
+    "spot": "Thiruvallur Town Street",
+    "lat": 13.254,
+    "lng": 80.054,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "pondiche_karaikal_karaikal_town_street",
+    "city": "Karaikal",
+    "state": "Pondicherry",
+    "spot": "Karaikal Town Street",
+    "lat": 10.915,
+    "lng": 79.798,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_an_kulgam_kulgam_town_street",
+    "city": "Kulgam",
+    "state": "Jammu And Kashmir",
+    "spot": "Kulgam Town Street",
+    "lat": 33.639,
+    "lng": 74.645,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_una_una_town_street",
+    "city": "Una",
+    "state": "Himachal Pradesh",
+    "spot": "Una Town Street",
+    "lat": 31.585,
+    "lng": 76.236,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_patiala_patiala_town_street",
+    "city": "Patiala",
+    "state": "Punjab",
+    "spot": "Patiala Town Street",
+    "lat": 30.234,
+    "lng": 76.336,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_champawat_champawat_town_street",
+    "city": "Champawat",
+    "state": "Uttarakhand",
+    "spot": "Champawat Town Street",
+    "lat": 29.288,
+    "lng": 80.063,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_ambala_ambala_town_street",
+    "city": "Ambala",
+    "state": "Haryana",
+    "spot": "Ambala Town Street",
+    "lat": 30.347,
+    "lng": 76.959,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "nct_of_d_south_south_town_street",
+    "city": "South",
+    "state": "Nct Of Delhi",
+    "spot": "South Town Street",
+    "lat": 28.505,
+    "lng": 77.252,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "rajastha_jodhpur_jodhpur_town_street",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "spot": "Jodhpur Town Street",
+    "lat": 26.737,
+    "lng": 72.873,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_meerut_meerut_town_street",
+    "city": "Meerut",
+    "state": "Uttar Pradesh",
+    "spot": "Meerut Town Street",
+    "lat": 28.995,
+    "lng": 77.78,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "bihar_sheikhpura_sheikhpura_town_street",
+    "city": "Sheikhpura",
+    "state": "Bihar",
+    "spot": "Sheikhpura Town Street",
+    "lat": 25.125,
+    "lng": 85.814,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_hugli_hugli_town_street",
+    "city": "Hugli",
+    "state": "West Bengal",
+    "spot": "Hugli Town Street",
+    "lat": 22.913,
+    "lng": 88.017,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_ranchi_ranchi_town_street",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "spot": "Ranchi Town Street",
+    "lat": 23.3,
+    "lng": 85.389,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "orissa_cuttack_cuttack_town_street",
+    "city": "Cuttack",
+    "state": "Orissa",
+    "spot": "Cuttack Town Street",
+    "lat": 20.369,
+    "lng": 85.468,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_bilaspur_bilaspur_town_street",
+    "city": "Bilaspur",
+    "state": "Chhattisgarh",
+    "spot": "Bilaspur Town Street",
+    "lat": 22.413,
+    "lng": 81.838,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_ujjain_ujjain_town_street",
+    "city": "Ujjain",
+    "state": "Madhya Pradesh",
+    "spot": "Ujjain Town Street",
+    "lat": 23.294,
+    "lng": 75.63,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_bhavnagar_bhavnagar_town_street",
+    "city": "Bhavnagar",
+    "state": "Gujarat",
+    "spot": "Bhavnagar Town Street",
+    "lat": 21.675,
+    "lng": 71.935,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_pune_pune_town_street",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "spot": "Pune Town Street",
+    "lat": 18.643,
+    "lng": 73.921,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "andhra_p_y_s_r_y_s_r_town_street",
+    "city": "Y.S.R.",
+    "state": "Andhra Pradesh",
+    "spot": "Y.S.R. Town Street",
+    "lat": 14.483,
+    "lng": 78.657,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_bellary_bellary_town_street",
+    "city": "Bellary",
+    "state": "Karnataka",
+    "spot": "Bellary Town Street",
+    "lat": 15.198,
+    "lng": 76.71,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "kerala_alappuzha_alappuzha_town_street",
+    "city": "Alappuzha",
+    "state": "Kerala",
+    "spot": "Alappuzha Town Street",
+    "lat": 9.491,
+    "lng": 76.415,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_kancheepuram_kancheepuram_town_street",
+    "city": "Kancheepuram",
+    "state": "Tamil Nadu",
+    "spot": "Kancheepuram Town Street",
+    "lat": 12.686,
+    "lng": 79.978,
+    "difficulty": "easy",
+    "clueLevel": "rich"
+  },
+  {
+    "id": "jammu_an_udhampur_udhampur_town_street",
+    "city": "Udhampur",
+    "state": "Jammu And Kashmir",
+    "spot": "Udhampur Town Street",
+    "lat": 32.895,
+    "lng": 75.335,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_bathinda_bathinda_town_street",
+    "city": "Bathinda",
+    "state": "Punjab",
+    "spot": "Bathinda Town Street",
+    "lat": 30.177,
+    "lng": 75.049,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_pithoragarh_pithoragarh_town_street",
+    "city": "Pithoragarh",
+    "state": "Uttarakhand",
+    "spot": "Pithoragarh Town Street",
+    "lat": 30.124,
+    "lng": 80.479,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_rohtak_rohtak_town_street",
+    "city": "Rohtak",
+    "state": "Haryana",
+    "spot": "Rohtak Town Street",
+    "lat": 28.893,
+    "lng": 76.576,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "nct_of_d_north_east_north_east_town_street",
+    "city": "North East",
+    "state": "Nct Of Delhi",
+    "spot": "North East Town Street",
+    "lat": 28.721,
+    "lng": 77.269,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_churu_churu_town_street",
+    "city": "Churu",
+    "state": "Rajasthan",
+    "spot": "Churu Town Street",
+    "lat": 28.204,
+    "lng": 74.693,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_agra_agra_town_street",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "spot": "Agra Town Street",
+    "lat": 27.075,
+    "lng": 77.892,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "bihar_nalanda_nalanda_town_street",
+    "city": "Nalanda",
+    "state": "Bihar",
+    "spot": "Nalanda Town Street",
+    "lat": 25.215,
+    "lng": 85.453,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_barddhaman_barddhaman_town_street",
+    "city": "Barddhaman",
+    "state": "West Bengal",
+    "spot": "Barddhaman Town Street",
+    "lat": 23.408,
+    "lng": 87.9,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_saraikela_kharsawan_saraikela_kharsawan_town_street",
+    "city": "Saraikela-Kharsawan",
+    "state": "Jharkhand",
+    "spot": "Saraikela-Kharsawan Town Street",
+    "lat": 22.819,
+    "lng": 85.919,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "orissa_ganjam_ganjam_town_street",
+    "city": "Ganjam",
+    "state": "Orissa",
+    "spot": "Ganjam Town Street",
+    "lat": 19.631,
+    "lng": 84.71,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_dakshin_bastar_dantewada_dakshin_bastar_dantewada_town_street",
+    "city": "Dakshin Bastar Dantewada",
+    "state": "Chhattisgarh",
+    "spot": "Dakshin Bastar Dantewada Town Street",
+    "lat": 18.563,
+    "lng": 81.553,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_burhanpur_burhanpur_town_street",
+    "city": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "spot": "Burhanpur Town Street",
+    "lat": 21.335,
+    "lng": 76.372,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_porbandar_porbandar_town_street",
+    "city": "Porbandar",
+    "state": "Gujarat",
+    "spot": "Porbandar Town Street",
+    "lat": 21.602,
+    "lng": 69.853,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_nashik_nashik_town_street",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "spot": "Nashik Town Street",
+    "lat": 20.226,
+    "lng": 74.1,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andhra_p_guntur_guntur_town_street",
+    "city": "Guntur",
+    "state": "Andhra Pradesh",
+    "spot": "Guntur Town Street",
+    "lat": 16.287,
+    "lng": 80.184,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_gadag_gadag_town_street",
+    "city": "Gadag",
+    "state": "Karnataka",
+    "spot": "Gadag Town Street",
+    "lat": 15.416,
+    "lng": 75.682,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "kerala_thiruvananthapuram_thiruvananthapuram_town_street",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "spot": "Thiruvananthapuram Town Street",
+    "lat": 8.577,
+    "lng": 77.053,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_tiruppur_tiruppur_town_street",
+    "city": "Tiruppur",
+    "state": "Tamil Nadu",
+    "spot": "Tiruppur Town Street",
+    "lat": 10.79,
+    "lng": 77.536,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_an_baramula_baramula_town_street",
+    "city": "Baramula",
+    "state": "Jammu And Kashmir",
+    "spot": "Baramula Town Street",
+    "lat": 34.125,
+    "lng": 74.531,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_hamirpur_hamirpur_town_street",
+    "city": "Hamirpur",
+    "state": "Himachal Pradesh",
+    "spot": "Hamirpur Town Street",
+    "lat": 31.655,
+    "lng": 76.54,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_faridkot_faridkot_town_street",
+    "city": "Faridkot",
+    "state": "Punjab",
+    "spot": "Faridkot Town Street",
+    "lat": 30.598,
+    "lng": 74.797,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_chamoli_chamoli_town_street",
+    "city": "Chamoli",
+    "state": "Uttarakhand",
+    "spot": "Chamoli Town Street",
+    "lat": 30.501,
+    "lng": 79.619,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_yamunanagar_yamunanagar_town_street",
+    "city": "Yamunanagar",
+    "state": "Haryana",
+    "spot": "Yamunanagar Town Street",
+    "lat": 30.215,
+    "lng": 77.325,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "nct_of_d_north_north_town_street",
+    "city": "North",
+    "state": "Nct Of Delhi",
+    "spot": "North Town Street",
+    "lat": 28.719,
+    "lng": 77.225,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_ganganagar_ganganagar_town_street",
+    "city": "Ganganagar",
+    "state": "Rajasthan",
+    "spot": "Ganganagar Town Street",
+    "lat": 29.453,
+    "lng": 73.563,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_varanasi_varanasi_town_street",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "spot": "Varanasi Town Street",
+    "lat": 25.373,
+    "lng": 82.945,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "bihar_rohtas_rohtas_town_street",
+    "city": "Rohtas",
+    "state": "Bihar",
+    "spot": "Rohtas Town Street",
+    "lat": 24.939,
+    "lng": 84.022,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_nadia_nadia_town_street",
+    "city": "Nadia",
+    "state": "West Bengal",
+    "spot": "Nadia Town Street",
+    "lat": 23.488,
+    "lng": 88.563,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_kodarma_kodarma_town_street",
+    "city": "Kodarma",
+    "state": "Jharkhand",
+    "spot": "Kodarma Town Street",
+    "lat": 24.458,
+    "lng": 85.499,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "orissa_anugul_anugul_town_street",
+    "city": "Anugul",
+    "state": "Orissa",
+    "spot": "Anugul Town Street",
+    "lat": 21.104,
+    "lng": 84.958,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_dhamtari_dhamtari_town_street",
+    "city": "Dhamtari",
+    "state": "Chhattisgarh",
+    "spot": "Dhamtari Town Street",
+    "lat": 20.537,
+    "lng": 81.717,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_hoshangabad_hoshangabad_town_street",
+    "city": "Hoshangabad",
+    "state": "Madhya Pradesh",
+    "spot": "Hoshangabad Town Street",
+    "lat": 22.601,
+    "lng": 77.926,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_valsad_valsad_town_street",
+    "city": "Valsad",
+    "state": "Gujarat",
+    "spot": "Valsad Town Street",
+    "lat": 20.432,
+    "lng": 73.145,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_aurangabad_aurangabad_town_street",
+    "city": "Aurangabad",
+    "state": "Maharashtra",
+    "spot": "Aurangabad Town Street",
+    "lat": 20.025,
+    "lng": 75.156,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andhra_p_chittoor_chittoor_town_street",
+    "city": "Chittoor",
+    "state": "Andhra Pradesh",
+    "spot": "Chittoor Town Street",
+    "lat": 13.307,
+    "lng": 78.982,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_shimoga_shimoga_town_street",
+    "city": "Shimoga",
+    "state": "Karnataka",
+    "spot": "Shimoga Town Street",
+    "lat": 14.055,
+    "lng": 75.238,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "kerala_malappuram_malappuram_town_street",
+    "city": "Malappuram",
+    "state": "Kerala",
+    "spot": "Malappuram Town Street",
+    "lat": 11.105,
+    "lng": 76.115,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_madurai_madurai_town_street",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "spot": "Madurai Town Street",
+    "lat": 9.936,
+    "lng": 78.011,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_an_bandipore_bandipore_town_street",
+    "city": "Bandipore",
+    "state": "Jammu And Kashmir",
+    "spot": "Bandipore Town Street",
+    "lat": 34.595,
+    "lng": 74.733,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_chamba_chamba_town_street",
+    "city": "Chamba",
+    "state": "Himachal Pradesh",
+    "spot": "Chamba Town Street",
+    "lat": 32.695,
+    "lng": 76.172,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_kapurthala_kapurthala_town_street",
+    "city": "Kapurthala",
+    "state": "Punjab",
+    "spot": "Kapurthala Town Street",
+    "lat": 31.384,
+    "lng": 75.344,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_garhwal_garhwal_town_street",
+    "city": "Garhwal",
+    "state": "Uttarakhand",
+    "spot": "Garhwal Town Street",
+    "lat": 29.882,
+    "lng": 78.683,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_hisar_hisar_town_street",
+    "city": "Hisar",
+    "state": "Haryana",
+    "spot": "Hisar Town Street",
+    "lat": 29.24,
+    "lng": 75.814,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "nct_of_d_south_west_south_west_town_street",
+    "city": "South West",
+    "state": "Nct Of Delhi",
+    "spot": "South West Town Street",
+    "lat": 28.576,
+    "lng": 77.028,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_sikar_sikar_town_street",
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "spot": "Sikar Town Street",
+    "lat": 27.662,
+    "lng": 75.03,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_jhansi_jhansi_town_street",
+    "city": "Jhansi",
+    "state": "Uttar Pradesh",
+    "spot": "Jhansi Town Street",
+    "lat": 25.529,
+    "lng": 78.65,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "bihar_lakhisarai_lakhisarai_town_street",
+    "city": "Lakhisarai",
+    "state": "Bihar",
+    "spot": "Lakhisarai Town Street",
+    "lat": 25.153,
+    "lng": 86.178,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_jalpaiguri_jalpaiguri_town_street",
+    "city": "Jalpaiguri",
+    "state": "West Bengal",
+    "spot": "Jalpaiguri Town Street",
+    "lat": 26.628,
+    "lng": 89.141,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_deoghar_deoghar_town_street",
+    "city": "Deoghar",
+    "state": "Jharkhand",
+    "spot": "Deoghar Town Street",
+    "lat": 24.332,
+    "lng": 86.715,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "orissa_rayagada_rayagada_town_street",
+    "city": "Rayagada",
+    "state": "Orissa",
+    "spot": "Rayagada Town Street",
+    "lat": 19.441,
+    "lng": 83.588,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_rajnandgaon_rajnandgaon_town_street",
+    "city": "Rajnandgaon",
+    "state": "Chhattisgarh",
+    "spot": "Rajnandgaon Town Street",
+    "lat": 20.972,
+    "lng": 80.697,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_anuppur_anuppur_town_street",
+    "city": "Anuppur",
+    "state": "Madhya Pradesh",
+    "spot": "Anuppur Town Street",
+    "lat": 23.034,
+    "lng": 81.753,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_jamnagar_jamnagar_town_street",
+    "city": "Jamnagar",
+    "state": "Gujarat",
+    "spot": "Jamnagar Town Street",
+    "lat": 22.331,
+    "lng": 70.063,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_raigarh_raigarh_town_street",
+    "city": "Raigarh",
+    "state": "Maharashtra",
+    "spot": "Raigarh Town Street",
+    "lat": 18.493,
+    "lng": 73.141,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andhra_p_kurnool_kurnool_town_street",
+    "city": "Kurnool",
+    "state": "Andhra Pradesh",
+    "spot": "Kurnool Town Street",
+    "lat": 15.555,
+    "lng": 77.904,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_bagalkot_bagalkot_town_street",
+    "city": "Bagalkot",
+    "state": "Karnataka",
+    "spot": "Bagalkot Town Street",
+    "lat": 16.29,
+    "lng": 75.58,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "kerala_kollam_kollam_town_street",
+    "city": "Kollam",
+    "state": "Kerala",
+    "spot": "Kollam Town Street",
+    "lat": 8.968,
+    "lng": 76.859,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_the_nilgiris_the_nilgiris_town_street",
+    "city": "The Nilgiris",
+    "state": "Tamil Nadu",
+    "spot": "The Nilgiris Town Street",
+    "lat": 11.447,
+    "lng": 76.698,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_an_ganderbal_ganderbal_town_street",
+    "city": "Ganderbal",
+    "state": "Jammu And Kashmir",
+    "spot": "Ganderbal Town Street",
+    "lat": 34.321,
+    "lng": 75.115,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_mandi_mandi_town_street",
+    "city": "Mandi",
+    "state": "Himachal Pradesh",
+    "spot": "Mandi Town Street",
+    "lat": 31.642,
+    "lng": 77.01,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_sangrur_sangrur_town_street",
+    "city": "Sangrur",
+    "state": "Punjab",
+    "spot": "Sangrur Town Street",
+    "lat": 30.208,
+    "lng": 75.82,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_tehri_garhwal_tehri_garhwal_town_street",
+    "city": "Tehri Garhwal",
+    "state": "Uttarakhand",
+    "spot": "Tehri Garhwal Town Street",
+    "lat": 30.466,
+    "lng": 78.489,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_sonipat_sonipat_town_street",
+    "city": "Sonipat",
+    "state": "Haryana",
+    "spot": "Sonipat Town Street",
+    "lat": 29.049,
+    "lng": 76.934,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "nct_of_d_north_west_north_west_town_street",
+    "city": "North West",
+    "state": "Nct Of Delhi",
+    "spot": "North West Town Street",
+    "lat": 28.778,
+    "lng": 77.077,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_jhunjhunun_jhunjhunun_town_street",
+    "city": "Jhunjhunun",
+    "state": "Rajasthan",
+    "spot": "Jhunjhunun Town Street",
+    "lat": 28.08,
+    "lng": 75.537,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_bareilly_bareilly_town_street",
+    "city": "Bareilly",
+    "state": "Uttar Pradesh",
+    "spot": "Bareilly Town Street",
+    "lat": 28.454,
+    "lng": 79.39,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "bihar_bhojpur_bhojpur_town_street",
+    "city": "Bhojpur",
+    "state": "Bihar",
+    "spot": "Bhojpur Town Street",
+    "lat": 25.453,
+    "lng": 84.565,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_south_twenty_four_parganas_south_twenty_four_parganas_town_street",
+    "city": "South Twenty Four Parganas",
+    "state": "West Bengal",
+    "spot": "South Twenty Four Parganas Town Street",
+    "lat": 22.178,
+    "lng": 88.388,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_hazaribagh_hazaribagh_town_street",
+    "city": "Hazaribagh",
+    "state": "Jharkhand",
+    "spot": "Hazaribagh Town Street",
+    "lat": 24.015,
+    "lng": 85.56,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "orissa_koraput_koraput_town_street",
+    "city": "Koraput",
+    "state": "Orissa",
+    "spot": "Koraput Town Street",
+    "lat": 18.738,
+    "lng": 82.657,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "chhattis_narayanpur_narayanpur_town_street",
+    "city": "Narayanpur",
+    "state": "Chhattisgarh",
+    "spot": "Narayanpur Town Street",
+    "lat": 19.66,
+    "lng": 81.079,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_ratlam_ratlam_town_street",
+    "city": "Ratlam",
+    "state": "Madhya Pradesh",
+    "spot": "Ratlam Town Street",
+    "lat": 23.502,
+    "lng": 74.956,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_gandhinagar_gandhinagar_town_street",
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "spot": "Gandhinagar Town Street",
+    "lat": 23.28,
+    "lng": 72.668,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_akola_akola_town_street",
+    "city": "Akola",
+    "state": "Maharashtra",
+    "spot": "Akola Town Street",
+    "lat": 20.762,
+    "lng": 77.191,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andhra_p_sri_potti_sriramulu_nellore_sri_potti_sriramulu_nellore_town_street",
+    "city": "Sri Potti Sriramulu Nellore",
+    "state": "Andhra Pradesh",
+    "spot": "Sri Potti Sriramulu Nellore Town Street",
+    "lat": 14.293,
+    "lng": 79.782,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_gulbarga_gulbarga_town_street",
+    "city": "Gulbarga",
+    "state": "Karnataka",
+    "spot": "Gulbarga Town Street",
+    "lat": 17.238,
+    "lng": 76.77,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "kerala_kasaragod_kasaragod_town_street",
+    "city": "Kasaragod",
+    "state": "Kerala",
+    "spot": "Kasaragod Town Street",
+    "lat": 12.427,
+    "lng": 75.192,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_theni_theni_town_street",
+    "city": "Theni",
+    "state": "Tamil Nadu",
+    "spot": "Theni Town Street",
+    "lat": 9.868,
+    "lng": 77.425,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_an_samba_samba_town_street",
+    "city": "Samba",
+    "state": "Jammu And Kashmir",
+    "spot": "Samba Town Street",
+    "lat": 32.589,
+    "lng": 75.14,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_kangra_kangra_town_street",
+    "city": "Kangra",
+    "state": "Himachal Pradesh",
+    "spot": "Kangra Town Street",
+    "lat": 32.078,
+    "lng": 76.27,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_barnala_barnala_town_street",
+    "city": "Barnala",
+    "state": "Punjab",
+    "spot": "Barnala Town Street",
+    "lat": 30.388,
+    "lng": 75.489,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_almora_almora_town_street",
+    "city": "Almora",
+    "state": "Uttarakhand",
+    "spot": "Almora Town Street",
+    "lat": 29.704,
+    "lng": 79.427,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_karnal_karnal_town_street",
+    "city": "Karnal",
+    "state": "Haryana",
+    "spot": "Karnal Town Street",
+    "lat": 29.695,
+    "lng": 76.925,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_sirohi_sirohi_town_street",
+    "city": "Sirohi",
+    "state": "Rajasthan",
+    "spot": "Sirohi Town Street",
+    "lat": 24.8,
+    "lng": 72.828,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttar_pr_firozabad_firozabad_town_street",
+    "city": "Firozabad",
+    "state": "Uttar Pradesh",
+    "spot": "Firozabad Town Street",
+    "lat": 27.195,
+    "lng": 78.487,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "bihar_gaya_gaya_town_street",
+    "city": "Gaya",
+    "state": "Bihar",
+    "spot": "Gaya Town Street",
+    "lat": 24.679,
+    "lng": 85.009,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "west_ben_murshidabad_murshidabad_town_street",
+    "city": "Murshidabad",
+    "state": "West Bengal",
+    "spot": "Murshidabad Town Street",
+    "lat": 24.288,
+    "lng": 88.375,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jharkhan_pashchimi_singhbhum_pashchimi_singhbhum_town_street",
+    "city": "Pashchimi Singhbhum",
+    "state": "Jharkhand",
+    "spot": "Pashchimi Singhbhum Town Street",
+    "lat": 22.428,
+    "lng": 85.532,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "orissa_puri_puri_town_street",
+    "city": "Puri",
+    "state": "Orissa",
+    "spot": "Puri Town Street",
+    "lat": 19.831,
+    "lng": 85.656,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "madhya_p_neemuch_neemuch_town_street",
+    "city": "Neemuch",
+    "state": "Madhya Pradesh",
+    "spot": "Neemuch Town Street",
+    "lat": 24.646,
+    "lng": 75.187,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "gujarat_bharuch_bharuch_town_street",
+    "city": "Bharuch",
+    "state": "Gujarat",
+    "spot": "Bharuch Town Street",
+    "lat": 21.834,
+    "lng": 72.883,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "maharash_amravati_amravati_town_street",
+    "city": "Amravati",
+    "state": "Maharashtra",
+    "spot": "Amravati Town Street",
+    "lat": 21.154,
+    "lng": 77.643,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "andhra_p_warangal_warangal_town_street",
+    "city": "Warangal",
+    "state": "Andhra Pradesh",
+    "spot": "Warangal Town Street",
+    "lat": 17.965,
+    "lng": 79.595,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "karnatak_davanagere_davanagere_town_street",
+    "city": "Davanagere",
+    "state": "Karnataka",
+    "spot": "Davanagere Town Street",
+    "lat": 14.368,
+    "lng": 75.888,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "kerala_kottayam_kottayam_town_street",
+    "city": "Kottayam",
+    "state": "Kerala",
+    "spot": "Kottayam Town Street",
+    "lat": 9.63,
+    "lng": 76.649,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "tamil_na_erode_erode_town_street",
+    "city": "Erode",
+    "state": "Tamil Nadu",
+    "spot": "Erode Town Street",
+    "lat": 11.489,
+    "lng": 77.353,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "jammu_an_kargil_kargil_town_street",
+    "city": "Kargil",
+    "state": "Jammu And Kashmir",
+    "spot": "Kargil Town Street",
+    "lat": 33.883,
+    "lng": 76.447,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "himachal_lahul_and_spiti_lahul_and_spiti_town_street",
+    "city": "Lahul AND Spiti",
+    "state": "Himachal Pradesh",
+    "spot": "Lahul AND Spiti Town Street",
+    "lat": 32.501,
+    "lng": 77.584,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "punjab_muktsar_muktsar_town_street",
+    "city": "Muktsar",
+    "state": "Punjab",
+    "spot": "Muktsar Town Street",
+    "lat": 30.283,
+    "lng": 74.526,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "uttarakh_uttarkashi_uttarkashi_town_street",
+    "city": "Uttarkashi",
+    "state": "Uttarakhand",
+    "spot": "Uttarkashi Town Street",
+    "lat": 30.968,
+    "lng": 78.634,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "haryana_kurukshetra_kurukshetra_town_street",
+    "city": "Kurukshetra",
+    "state": "Haryana",
+    "spot": "Kurukshetra Town Street",
+    "lat": 30.053,
+    "lng": 76.761,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  },
+  {
+    "id": "rajastha_baran_baran_town_street",
+    "city": "Baran",
+    "state": "Rajasthan",
+    "spot": "Baran Town Street",
+    "lat": 24.918,
+    "lng": 76.692,
+    "difficulty": "medium",
+    "clueLevel": "subtle"
+  }
+]

@@ -135,6 +135,16 @@ button, input, select { font: inherit; color: inherit; }
   color: var(--ink);
 }
 .score-hud .val.gold { color: var(--gold); }
+.diff-select {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+}
 
 /* ─── Full-bleed Street Viewport ─────────────────────────────────────────────── */
 .stage-viewport {

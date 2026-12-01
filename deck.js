@@ -9,6 +9,8 @@ export const CURATED_DECK = [
     state: "Karnataka",
     lat: 12.978396,
     lng: 77.640838,
+    difficulty: "easy",
+    clueLevel: "rich",
     captureDate: "Mar 2026",
     todayUrl: "assets/streets/bengaluru_today.png",
     midUrl: "assets/streets/bengaluru_2037.jpg",
